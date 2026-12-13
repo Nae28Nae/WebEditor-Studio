@@ -98,6 +98,8 @@
     --color-amber-400: oklch(82.8% .189 84.429);
     --color-amber-500: oklch(76.9% .188 70.08);
     --color-amber-600: oklch(66.6% .179 58.318);
+    --color-amber-700: oklch(55.5% .163 48.998);
+    --color-amber-800: oklch(47.3% .137 46.201);
     --color-emerald-50: oklch(97.9% .021 166.113);
     --color-emerald-100: oklch(95% .052 163.051);
     --color-emerald-200: oklch(90.5% .093 164.15);
@@ -676,6 +678,10 @@
     margin-top: calc(var(--spacing) * 2);
   }
 
+  .mt-4 {
+    margin-top: calc(var(--spacing) * 4);
+  }
+
   .mt-5 {
     margin-top: calc(var(--spacing) * 5);
   }
@@ -914,14 +920,6 @@
 
   .w-56 {
     width: calc(var(--spacing) * 56);
-  }
-
-  .w-\[264px\] {
-    width: 264px;
-  }
-
-  .w-\[292px\] {
-    width: 292px;
   }
 
   .w-full {
@@ -1618,6 +1616,10 @@
     padding: calc(var(--spacing) * 2);
   }
 
+  .p-2\.5 {
+    padding: calc(var(--spacing) * 2.5);
+  }
+
   .p-3 {
     padding: calc(var(--spacing) * 3);
   }
@@ -1834,6 +1836,10 @@
 
   .text-amber-600 {
     color: var(--color-amber-600);
+  }
+
+  .text-amber-700 {
+    color: var(--color-amber-700);
   }
 
   .text-blue-600 {
@@ -2083,6 +2089,10 @@
       border-color: var(--color-slate-300);
     }
 
+    .hover\:bg-amber-50:hover {
+      background-color: var(--color-amber-50);
+    }
+
     .hover\:bg-blue-50:hover {
       background-color: var(--color-blue-50);
     }
@@ -2153,6 +2163,10 @@
       background-color: var(--color-slate-800);
     }
 
+    .hover\:bg-slate-900:hover {
+      background-color: var(--color-slate-900);
+    }
+
     .hover\:bg-violet-700:hover {
       background-color: var(--color-violet-700);
     }
@@ -2175,6 +2189,10 @@
       .hover\:bg-white\/20:hover {
         background-color: color-mix(in oklab, var(--color-white) 20%, transparent);
       }
+    }
+
+    .hover\:text-amber-800:hover {
+      color: var(--color-amber-800);
     }
 
     .hover\:text-blue-600:hover {
@@ -2269,8 +2287,70 @@
   }
 
   @media (min-width: 40rem) {
+    .sm\:mt-5 {
+      margin-top: calc(var(--spacing) * 5);
+    }
+
+    .sm\:hidden {
+      display: none;
+    }
+
     .sm\:inline {
       display: inline;
+    }
+
+    .sm\:gap-1 {
+      gap: var(--spacing);
+    }
+
+    .sm\:gap-3 {
+      gap: calc(var(--spacing) * 3);
+    }
+
+    .sm\:gap-6 {
+      gap: calc(var(--spacing) * 6);
+    }
+
+    .sm\:gap-8 {
+      gap: calc(var(--spacing) * 8);
+    }
+
+    .sm\:p-6 {
+      padding: calc(var(--spacing) * 6);
+    }
+
+    .sm\:p-8 {
+      padding: calc(var(--spacing) * 8);
+    }
+
+    .sm\:px-2 {
+      padding-inline: calc(var(--spacing) * 2);
+    }
+
+    .sm\:px-2\.5 {
+      padding-inline: calc(var(--spacing) * 2.5);
+    }
+
+    .sm\:px-3 {
+      padding-inline: calc(var(--spacing) * 3);
+    }
+
+    .sm\:px-4 {
+      padding-inline: calc(var(--spacing) * 4);
+    }
+
+    .sm\:px-5 {
+      padding-inline: calc(var(--spacing) * 5);
+    }
+
+    .sm\:text-sm {
+      font-size: var(--text-sm);
+      line-height: var(--tw-leading, var(--text-sm--line-height));
+    }
+
+    .sm\:text-xs {
+      font-size: var(--text-xs);
+      line-height: var(--tw-leading, var(--text-xs--line-height));
     }
   }
 
@@ -2281,8 +2361,40 @@
   }
 
   @media (min-width: 64rem) {
+    .lg\:block {
+      display: block;
+    }
+
+    .lg\:flex {
+      display: flex;
+    }
+
+    .lg\:hidden {
+      display: none;
+    }
+
     .lg\:inline {
       display: inline;
+    }
+
+    .lg\:min-h-0 {
+      min-height: 0;
+    }
+
+    .lg\:w-\[264px\] {
+      width: 264px;
+    }
+
+    .lg\:w-\[292px\] {
+      width: 292px;
+    }
+
+    .lg\:min-w-0 {
+      min-width: 0;
+    }
+
+    .lg\:flex-1 {
+      flex: 1;
     }
   }
 
@@ -14344,6 +14456,36 @@ var ARCHITECTURE_SVG = `data:image/svg+xml;utf8,${encodeURIComponent(`
   <rect x="560" y="338" width="140" height="12" rx="4" fill="#94a3b8"/>
 </svg>
 `)}`;
+var PIZZA_SVG = `data:image/svg+xml;utf8,${encodeURIComponent(`
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520">
+  <rect width="640" height="520" fill="#fff7ed"/>
+  <circle cx="320" cy="260" r="222" fill="#fed7aa" opacity="0.5"/>
+  <circle cx="320" cy="260" r="196" fill="#d97706"/>
+  <circle cx="320" cy="260" r="172" fill="#dc2626"/>
+  <circle cx="320" cy="260" r="160" fill="#fde68a"/>
+  <circle cx="245" cy="200" r="32" fill="#fef3c7" opacity="0.9"/>
+  <circle cx="390" cy="205" r="36" fill="#fef3c7" opacity="0.9"/>
+  <circle cx="310" cy="315" r="40" fill="#fef3c7" opacity="0.9"/>
+  <circle cx="400" cy="320" r="28" fill="#fef3c7" opacity="0.9"/>
+  <circle cx="230" cy="300" r="26" fill="#fef3c7" opacity="0.9"/>
+  <g fill="#78350f">
+    <path d="M235 165c14-14 36-14 48 0 6 7-4 14-16 14v18h-16v-18c-12 0-22-7-16-14z"/>
+    <path d="M365 170c14-14 36-14 48 0 6 7-4 14-16 14v18h-16v-18c-12 0-22-7-16-14z"/>
+    <path d="M295 245c14-14 36-14 48 0 6 7-4 14-16 14v18h-16v-18c-12 0-22-7-16-14z"/>
+    <path d="M210 275c14-14 36-14 48 0 6 7-4 14-16 14v18h-16v-18c-12 0-22-7-16-14z"/>
+    <path d="M370 295c14-14 36-14 48 0 6 7-4 14-16 14v18h-16v-18c-12 0-22-7-16-14z"/>
+    <path d="M285 345c14-14 36-14 48 0 6 7-4 14-16 14v18h-16v-18c-12 0-22-7-16-14z"/>
+  </g>
+  <g fill="#15803d">
+    <ellipse cx="320" cy="185" rx="18" ry="9" transform="rotate(-25 320 185)"/>
+    <ellipse cx="265" cy="240" rx="16" ry="8" transform="rotate(20 265 240)"/>
+    <ellipse cx="355" cy="255" rx="18" ry="9" transform="rotate(-35 355 255)"/>
+    <ellipse cx="325" cy="310" rx="16" ry="8" transform="rotate(15 325 310)"/>
+  </g>
+  <line x1="320" y1="64" x2="320" y2="456" stroke="#b45309" stroke-width="2" opacity="0.25"/>
+  <line x1="124" y1="260" x2="516" y2="260" stroke="#b45309" stroke-width="2" opacity="0.25"/>
+</svg>
+`)}`;
 function createDefaultFrame(type, x, y, w, h, index = 1, shape = "rect") {
 	const labels = {
 		text: "Text",
@@ -15032,6 +15174,409 @@ function createOpenSourceShowcaseProject() {
 		updatedAt: Date.now()
 	};
 }
+function createMushroomPizzaProject() {
+	const sampleAudio = createSampleWavDataUrl();
+	const w = 1200;
+	const h = 675;
+	const p1 = "pizza-slide-1";
+	const p2 = "pizza-slide-2";
+	const p3 = "pizza-slide-3";
+	const makeNav = () => ({
+		...createDefaultFrame("nav", 40, 24, 1120, 48, 1),
+		radius: 10,
+		navBg: "#7c2d12",
+		navColor: "#fff7ed",
+		fontSize: 14,
+		navItems: [
+			{
+				label: "01 Pizza cu Ciuperci",
+				href: "",
+				target: "_self",
+				pageId: p1
+			},
+			{
+				label: "02 Ingrediente",
+				href: "",
+				target: "_self",
+				pageId: p2
+			},
+			{
+				label: "03 Preparare & Coacere",
+				href: "",
+				target: "_self",
+				pageId: p3
+			}
+		]
+	});
+	const pages = [
+		{
+			id: p1,
+			title: "01. Pizza cu Ciuperci",
+			width: w,
+			height: h,
+			bgColor: "#fffbeb",
+			bgImage: null,
+			frames: [
+				makeNav(),
+				{
+					...createDefaultFrame("shape", 40, 96, 300, 32, 1, "rect"),
+					name: "Category Badge",
+					fill: "#ffedd5",
+					borderColor: "#fdba74",
+					borderWidth: 1,
+					radius: 6,
+					color: "#9a3412",
+					fontSize: 11,
+					bold: true,
+					align: "center",
+					content: "REȚETĂ DE CASĂ · ALUAT CROQUANT"
+				},
+				{
+					...createDefaultFrame("text", 40, 140, 620, 200, 1),
+					name: "Hero Title",
+					content: "# Pizza cu Ciuperci & Mozzarella\n\nBlat aerat cu margine crocantă, sos aromat de roșii cu busuioc și ciuperci Champignon rumenite ușor înainte de coacere.",
+					contentType: "markdown",
+					fontFamily: "Plus Jakarta Sans",
+					fontSize: 18,
+					color: "#431407",
+					align: "left"
+				},
+				{
+					...createDefaultFrame("text", 40, 360, 195, 92, 2),
+					name: "Metric 1 - Timp",
+					content: "### Timp total\n**~80 min** (cu dospire)",
+					contentType: "markdown",
+					fontSize: 14,
+					color: "#431407",
+					fill: "#ffffff",
+					borderColor: "#fed7aa",
+					borderWidth: 1,
+					radius: 12,
+					align: "center"
+				},
+				{
+					...createDefaultFrame("text", 252, 360, 195, 92, 3),
+					name: "Metric 2 - Porții",
+					content: "### Porții\n**8 felii** (2 tăvi)",
+					contentType: "markdown",
+					fontSize: 14,
+					color: "#431407",
+					fill: "#ffffff",
+					borderColor: "#fed7aa",
+					borderWidth: 1,
+					radius: 12,
+					align: "center"
+				},
+				{
+					...createDefaultFrame("text", 464, 360, 196, 92, 4),
+					name: "Metric 3 - Cuptor",
+					content: "### Cuptor\n**240°C · 12 min**",
+					contentType: "markdown",
+					fontSize: 14,
+					color: "#431407",
+					fill: "#ffffff",
+					borderColor: "#fed7aa",
+					borderWidth: 1,
+					radius: 12,
+					align: "center"
+				},
+				{
+					...createDefaultFrame("text", 40, 482, 270, 54, 5),
+					name: "CTA Ingrediente",
+					content: "Vezi Ingredientele →",
+					fontFamily: "Plus Jakarta Sans",
+					fontSize: 15,
+					bold: true,
+					color: "#ffffff",
+					fill: "#c2410c",
+					radius: 10,
+					align: "center",
+					linkPageId: p2
+				},
+				{
+					...createDefaultFrame("image", 690, 96, 470, 520, 1),
+					name: "Ilustrație Pizza cu Ciuperci",
+					src: PIZZA_SVG,
+					fit: "contain",
+					fill: "#fff7ed",
+					borderColor: "#fed7aa",
+					borderWidth: 1,
+					radius: 16
+				}
+			]
+		},
+		{
+			id: p2,
+			title: "02. Ingrediente",
+			width: w,
+			height: h,
+			bgColor: "#ffffff",
+			bgImage: null,
+			frames: [
+				makeNav(),
+				{
+					...createDefaultFrame("text", 40, 92, 1120, 74, 1),
+					name: "Ingrediente Heading",
+					content: "## Ingrediente necesare (2 pizza medii / 8 felii)\nPregătește ingredientele la temperatura camerei pentru un aluat elastic și un topping echilibrat.",
+					contentType: "markdown",
+					fontSize: 16,
+					color: "#431407",
+					align: "left"
+				},
+				{
+					...createDefaultFrame("table", 40, 184, 720, 436, 1),
+					name: "Tabel Ingrediente",
+					fill: "#ffffff",
+					borderColor: "#fed7aa",
+					borderWidth: 1,
+					rows: 7,
+					cols: 3,
+					header: true,
+					tableData: [
+						[
+							{
+								type: "text",
+								text: "Ingredient",
+								src: ""
+							},
+							{
+								type: "text",
+								text: "Cantitate",
+								src: ""
+							},
+							{
+								type: "text",
+								text: "Secțiune",
+								src: ""
+							}
+						],
+						[
+							{
+								type: "text",
+								text: "Făină albă tip 00 sau 650",
+								src: ""
+							},
+							{
+								type: "text",
+								text: "500 g",
+								src: ""
+							},
+							{
+								type: "text",
+								text: "Aluat",
+								src: ""
+							}
+						],
+						[
+							{
+								type: "text",
+								text: "Apă călduță",
+								src: ""
+							},
+							{
+								type: "text",
+								text: "300 ml",
+								src: ""
+							},
+							{
+								type: "text",
+								text: "Aluat",
+								src: ""
+							}
+						],
+						[
+							{
+								type: "text",
+								text: "Drojdie uscată + Zahăr",
+								src: ""
+							},
+							{
+								type: "text",
+								text: "7 g + 1 linguriță",
+								src: ""
+							},
+							{
+								type: "text",
+								text: "Aluat",
+								src: ""
+							}
+						],
+						[
+							{
+								type: "text",
+								text: "Ulei de măsline + Sare",
+								src: ""
+							},
+							{
+								type: "text",
+								text: "2 linguri + 10 g",
+								src: ""
+							},
+							{
+								type: "text",
+								text: "Aluat",
+								src: ""
+							}
+						],
+						[
+							{
+								type: "text",
+								text: "Ciuperci Champignon proaspete",
+								src: ""
+							},
+							{
+								type: "text",
+								text: "350 g (feliate)",
+								src: ""
+							},
+							{
+								type: "text",
+								text: "Topping",
+								src: ""
+							}
+						],
+						[
+							{
+								type: "text",
+								text: "Sos de roșii cu oregano + Mozzarella",
+								src: ""
+							},
+							{
+								type: "text",
+								text: "200 ml + 250 g",
+								src: ""
+							},
+							{
+								type: "text",
+								text: "Topping",
+								src: ""
+							}
+						]
+					]
+				},
+				{
+					...createDefaultFrame("text", 786, 184, 374, 344, 2),
+					name: "Secretul Bucătarului",
+					content: "### Secretul Bucătarului\n\nCiupercile crude lasă multă apă în cuptor. **Trage-le 4–5 minute la tigaie** în 1 lingură de ulei cu puțin usturoi și cimbru înainte de a le așeza peste mozzarella.\n\n- Aluatul rămâne **crocant** la mijloc\n- Aroma ciupercilor devine mult mai intensă\n- Adaugă **busuioc proaspăt** doar după coacere",
+					contentType: "markdown",
+					fontSize: 14,
+					color: "#431407",
+					fill: "#fff7ed",
+					borderColor: "#fdba74",
+					borderWidth: 1,
+					radius: 14,
+					align: "left"
+				},
+				{
+					...createDefaultFrame("text", 786, 556, 374, 60, 3),
+					name: "CTA Preparare",
+					content: "Mergi la Preparare →",
+					fontFamily: "Plus Jakarta Sans",
+					fontSize: 15,
+					bold: true,
+					color: "#ffffff",
+					fill: "#c2410c",
+					radius: 10,
+					align: "center",
+					linkPageId: p3
+				}
+			]
+		},
+		{
+			id: p3,
+			title: "03. Preparare & Coacere",
+			width: w,
+			height: h,
+			bgColor: "#fffbeb",
+			bgImage: null,
+			frames: [
+				makeNav(),
+				{
+					...createDefaultFrame("text", 40, 92, 1120, 74, 1),
+					name: "Preparare Heading",
+					content: "## Mod de preparare pas cu pas\nUrmează cei 3 pași simpli pentru o pizza de casă aromată și bine rumenită.",
+					contentType: "markdown",
+					fontSize: 16,
+					color: "#431407",
+					align: "left"
+				},
+				{
+					...createDefaultFrame("text", 40, 186, 356, 260, 2),
+					name: "Pasul 1 - Aluatul",
+					content: "### Pasul 1 — Aluatul\n\n1. Dizolvă drojdia și zahărul în apa călduță (5 min).\n2. Frământă cu făina, sarea și uleiul timp de **8–10 minute**.\n3. Acoperă bolul și lasă la dospit **45–60 min** până își dublează volumul.",
+					contentType: "markdown",
+					fontSize: 14,
+					color: "#431407",
+					fill: "#ffffff",
+					borderColor: "#fed7aa",
+					borderWidth: 1,
+					radius: 14,
+					align: "left"
+				},
+				{
+					...createDefaultFrame("text", 422, 186, 356, 260, 3),
+					name: "Pasul 2 - Sosul & Ciupercile",
+					content: "### Pasul 2 — Sosul & Ciupercile\n\n1. Feliază ciupercile și sotează-le 4–5 min cu un praf de sare și piper.\n2. Împarte aluatul în 2 bile și întinde discuri subțiri pe hârtie de copt.\n3. Unge cu sos de roșii, presară mozzarella și distribuie ciupercile.",
+					contentType: "markdown",
+					fontSize: 14,
+					color: "#431407",
+					fill: "#ffffff",
+					borderColor: "#fed7aa",
+					borderWidth: 1,
+					radius: 14,
+					align: "left"
+				},
+				{
+					...createDefaultFrame("text", 804, 186, 356, 260, 4),
+					name: "Pasul 3 - Coacerea",
+					content: "### Pasul 3 — Coacerea\n\n1. Preîncălzește cuptorul la **240°C** (ideal cu tava încinsă înăuntru).\n2. Coace **10–12 minute** până când marginile devin aurii.\n3. Presară busuioc proaspăt și câteva picături de ulei de măsline.",
+					contentType: "markdown",
+					fontSize: 14,
+					color: "#431407",
+					fill: "#ffffff",
+					borderColor: "#fed7aa",
+					borderWidth: 1,
+					radius: 14,
+					align: "left"
+				},
+				{
+					...createDefaultFrame("audio", 40, 474, 738, 134, 1),
+					name: "Semnal Timer Cuptor",
+					src: sampleAudio,
+					audioTitle: "Timer Cuptor — 12 minute (Sunet Demo)",
+					audioArtist: "Poftă bună! Îl poți înlocui cu propria notiță audio.",
+					audioAccent: "#c2410c",
+					fill: "#ffffff",
+					borderColor: "#fed7aa"
+				},
+				{
+					...createDefaultFrame("text", 804, 494, 356, 94, 5),
+					name: "Înapoi la Slide 01",
+					content: "← Înapoi la Prezentare (Slide 01)",
+					fontFamily: "Plus Jakarta Sans",
+					fontSize: 15,
+					bold: true,
+					color: "#fff7ed",
+					fill: "#7c2d12",
+					radius: 12,
+					align: "center",
+					linkPageId: p1
+				}
+			]
+		}
+	];
+	return {
+		version: 4,
+		id: `proj_${Date.now()}`,
+		title: "Rețetă: Pizza cu Ciuperci",
+		mode: "presentation",
+		activePageId: p1,
+		gridSize: 10,
+		snapSize: 10,
+		pages,
+		updatedAt: Date.now()
+	};
+}
 // src/utils/i18n.ts
 var TRANSLATIONS = {
 	en: {
@@ -15044,6 +15589,7 @@ var TRANSLATIONS = {
 		newPresentation: "New Presentation Deck",
 		newWebPage: "New Web Page Project",
 		openSourceDeck: "Open Source Deck (YouTube & GitHub)",
+		pizzaRecipe: "Example: Mushroom Pizza Recipe",
 		exportHtml: "Export HTML",
 		exportZip: "Export Project (.zip)",
 		saveFolder: "Save to Folder…",
@@ -15117,6 +15663,7 @@ var TRANSLATIONS = {
 		markdown: "Markdown (rendered)",
 		imageSection: "Image Source",
 		uploadImage: "Upload Image…",
+		takePhoto: "Camera",
 		imageUrlPlaceholder: "Paste image URL or data URI…",
 		fitMode: "Framing",
 		cover: "Fill frame (cover)",
@@ -15165,7 +15712,10 @@ var TRANSLATIONS = {
 		shortcutsTitle: "Quick Guide & Shortcuts",
 		close: "Close",
 		save: "Save",
-		cancel: "Cancel"
+		cancel: "Cancel",
+		mobilePages: "Slides & Frames",
+		mobileCanvas: "Canvas",
+		mobileProps: "Properties"
 	},
 	ro: {
 		appName: "WebEditor Studio",
@@ -15177,6 +15727,7 @@ var TRANSLATIONS = {
 		newPresentation: "Prezentare Nouă (Slide-uri)",
 		newWebPage: "Pagină Web Nouă",
 		openSourceDeck: "Prezentare Open Source (YouTube & GitHub)",
+		pizzaRecipe: "Exemplu: Rețetă Pizza cu Ciuperci",
 		exportHtml: "Salvează HTML",
 		exportZip: "Exportă Proiect (.zip)",
 		saveFolder: "Salvează în Folder…",
@@ -15250,6 +15801,7 @@ var TRANSLATIONS = {
 		markdown: "Markdown (randat)",
 		imageSection: "Sursă Imagine",
 		uploadImage: "Alege imagine…",
+		takePhoto: "Cameră",
 		imageUrlPlaceholder: "Lipește link imagine…",
 		fitMode: "Încadrare",
 		cover: "Umple cadrul (cover)",
@@ -15298,7 +15850,10 @@ var TRANSLATIONS = {
 		shortcutsTitle: "Ghid rapid și scurtături",
 		close: "Închide",
 		save: "Salvează",
-		cancel: "Anulează"
+		cancel: "Anulează",
+		mobilePages: "Slide-uri & Cadre",
+		mobileCanvas: "Pagină",
+		mobileProps: "Proprietăți"
 	}
 };
 function t(lang) {
@@ -15429,7 +15984,7 @@ function buildExportImageCss(frame) {
 	}
 	return parts.join(";");
 }
-async function renderFrameHtml(frame, pageIndexMap, resolveAsset) {
+async function renderFrameHtml(frame, pageIndexMap, resolveAsset, pageFileMap) {
 	const isCircle = frame.shape === "circle";
 	const styles = [
 		`left:${Math.round(frame.x)}px`,
@@ -15451,6 +16006,7 @@ async function renderFrameHtml(frame, pageIndexMap, resolveAsset) {
 	}) : frame.link : "";
 	const wrapLink = (inner) => {
 		if (frame.linkPageId && pageIndexMap.has(frame.linkPageId)) {
+			if (pageFileMap && pageFileMap.has(frame.linkPageId)) return `<a class="frame-link" href="./${escapeHtml(pageFileMap.get(frame.linkPageId))}">${inner}</a>`;
 			const idx = pageIndexMap.get(frame.linkPageId);
 			return `<a class="frame-link" href="#slide-${idx + 1}" onclick="goToSlide(${idx});return false;">${inner}</a>`;
 		}
@@ -15523,6 +16079,7 @@ async function renderFrameHtml(frame, pageIndexMap, resolveAsset) {
 			const label = escapeHtml(item.label || "");
 			if (!label) return "";
 			if (item.pageId && pageIndexMap.has(item.pageId)) {
+				if (pageFileMap && pageFileMap.has(item.pageId)) return `<a href="./${escapeHtml(pageFileMap.get(item.pageId))}" style="color:${frame.navColor || "#fff"};font-family:'${escapeHtml(frame.fontFamily || "DM Sans")}',sans-serif;font-size:${frame.fontSize || 15}px;">${label}</a>`;
 				const idx = pageIndexMap.get(item.pageId);
 				return `<a href="#slide-${idx + 1}" onclick="goToSlide(${idx});return false;" style="color:${frame.navColor || "#fff"};font-family:'${escapeHtml(frame.fontFamily || "DM Sans")}',sans-serif;font-size:${frame.fontSize || 15}px;">${label}</a>`;
 			}
@@ -15546,8 +16103,11 @@ async function renderFrameHtml(frame, pageIndexMap, resolveAsset) {
 			if (cell.text) parts.push(`<span>${escapeHtml(cell.text)}</span>`);
 			let inner = parts.join("");
 			if (cell.linkPageId && pageIndexMap.has(cell.linkPageId)) {
-				const targetIdx = pageIndexMap.get(cell.linkPageId);
-				inner = `<a class="cell-link" href="#slide-${targetIdx + 1}" onclick="goToSlide(${targetIdx});return false;">${inner}</a>`;
+				if (pageFileMap && pageFileMap.has(cell.linkPageId)) inner = `<a class="cell-link" href="./${escapeHtml(pageFileMap.get(cell.linkPageId))}">${inner}</a>`;
+				else {
+					const targetIdx = pageIndexMap.get(cell.linkPageId);
+					inner = `<a class="cell-link" href="#slide-${targetIdx + 1}" onclick="goToSlide(${targetIdx});return false;">${inner}</a>`;
+				}
 			} else {
 				const cellHref = cell.linkMediaId ? await resolveAsset({
 					src: cell.link,
@@ -15591,9 +16151,11 @@ async function buildStandaloneHtml(project, resolveAsset = defaultAssetResolver)
 		const bgStyle = bgImg ? `background:${page.bgColor} url('${escapeHtml(bgImg)}') center / cover no-repeat;` : `background:${page.bgColor};`;
 		const frames = await Promise.all(page.frames.map((f) => renderFrameHtml(f, pageIndexMap, resolveAsset)));
 		return `
-      <section id="slide-${index + 1}" class="slide-page${index === 0 ? " active" : ""}" style="width:${page.width}px;height:${page.height}px;${bgStyle}">
-        ${frames.join("\n        ")}
-      </section>`;
+      <div class="slide-shell${index === 0 ? " active" : ""}" data-w="${page.width}" data-h="${page.height}">
+        <section id="slide-${index + 1}" class="slide-page" style="width:${page.width}px;height:${page.height}px;${bgStyle}">
+          ${frames.join("\n        ")}
+        </section>
+      </div>`;
 	}));
 	const isPresentation = project.mode === "presentation";
 	return `<!DOCTYPE html>
@@ -15607,18 +16169,20 @@ async function buildStandaloneHtml(project, resolveAsset = defaultAssetResolver)
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <style>
     * { box-sizing: border-box; }
+    html, body { max-width: 100%; overflow-x: hidden; }
     body {
       margin: 0;
-      padding: ${isPresentation ? "24px 24px 72px" : "24px"};
+      padding: ${isPresentation ? "24px 24px 76px" : "24px"};
       background: ${isPresentation ? "#0f172a" : "#f1f5f9"};
       font-family: 'DM Sans', system-ui, sans-serif;
       display: flex;
       flex-direction: column;
       align-items: center;
+      ${isPresentation ? "justify-content: center;" : ""}
       gap: 28px;
       min-height: 100vh;
     }
-    .slide-page {
+    .slide-shell {
       position: relative;
       overflow: hidden;
       box-shadow: 0 20px 50px rgba(15, 23, 42, 0.22);
@@ -15626,7 +16190,13 @@ async function buildStandaloneHtml(project, resolveAsset = defaultAssetResolver)
       flex-shrink: 0;
       ${isPresentation ? "display: none;" : "display: block;"}
     }
-    .slide-page.active { display: block; }
+    .slide-shell.active { display: block; }
+    .slide-page {
+      position: relative;
+      overflow: hidden;
+      transform-origin: top left;
+      display: block;
+    }
     .frame { position: absolute; overflow: hidden; }
     .frame-link { display: block; width: 100%; height: 100%; color: inherit; text-decoration: none; }
     .frame-text { width: 100%; height: 100%; padding: 14px; display: flex; align-items: center; white-space: pre-wrap; word-break: break-word; }
@@ -15641,7 +16211,7 @@ async function buildStandaloneHtml(project, resolveAsset = defaultAssetResolver)
     .audio-artist { font-size: 12px; color: #64748b; }
     .frame-audio audio { width: 100%; height: 34px; }
     .frame-nav { display: flex; align-items: center; width: 100%; height: 100%; }
-    .frame-nav a { flex: 1; display: flex; align-items: center; justify-content: center; height: 100%; text-decoration: none; font-weight: 600; padding: 0 12px; transition: opacity 0.15s; }
+    .frame-nav a { flex: 1; display: flex; align-items: center; justify-content: center; height: 100%; text-decoration: none; font-weight: 600; padding: 0 12px; transition: opacity 0.15s; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .frame-nav a:hover { opacity: 0.8; }
     .frame-table table { width: 100%; height: 100%; border-collapse: collapse; }
     .frame-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: center; vertical-align: middle; font-size: 14px; }
@@ -15650,7 +16220,7 @@ async function buildStandaloneHtml(project, resolveAsset = defaultAssetResolver)
     ${isPresentation ? `
     .deck-controls {
       position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%);
-      display: flex; align-items: center; gap: 12px;
+      display: flex; align-items: center; gap: 12px; white-space: nowrap;
       background: rgba(15, 23, 42, 0.92); color: #fff;
       padding: 8px 16px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.14);
       backdrop-filter: blur(8px); z-index: 999;
@@ -15661,6 +16231,21 @@ async function buildStandaloneHtml(project, resolveAsset = defaultAssetResolver)
     }
     .deck-controls button:disabled { opacity: 0.4; cursor: default; }
     .deck-counter { font-size: 13px; font-variant-numeric: tabular-nums; min-width: 56px; text-align: center; }` : ""}
+    @media (max-width: 640px) {
+      body {
+        padding: ${isPresentation ? "12px 8px 72px" : "12px 8px"};
+        gap: 16px;
+      }
+      .deck-controls {
+        bottom: 12px;
+        padding: 6px 10px;
+        gap: 8px;
+      }
+      .deck-controls button {
+        padding: 6px 10px;
+        font-size: 12px;
+      }
+    }
   </style>
 </head>
 <body>
@@ -15672,32 +16257,267 @@ async function buildStandaloneHtml(project, resolveAsset = defaultAssetResolver)
     <button id="nextBtn" onclick="nextSlide()">Next →</button>
   </div>` : ""}
   <script>
+    const shells = Array.from(document.querySelectorAll('.slide-shell'));
     const slides = Array.from(document.querySelectorAll('.slide-page'));
     let current = 0;
+
+    function fitSlides() {
+      const vw = document.documentElement.clientWidth || window.innerWidth;
+      const vh = document.documentElement.clientHeight || window.innerHeight;
+      const isMobile = vw < 640;
+      const padX = isMobile ? 16 : 48;
+      const padY = isMobile ? 88 : 112;
+
+      shells.forEach((shell) => {
+        const slide = shell.querySelector('.slide-page');
+        if (!slide) return;
+        const baseW = Number(shell.getAttribute('data-w')) || slide.offsetWidth || 1200;
+        const baseH = Number(shell.getAttribute('data-h')) || slide.offsetHeight || 675;
+        const scaleW = (vw - padX) / baseW;
+        const scale = ${isPresentation ? "Math.max(0.15, Math.min(1, scaleW, (vh - padY) / baseH))" : "Math.max(0.15, Math.min(1, scaleW))"};
+        shell.style.width = Math.round(baseW * scale) + 'px';
+        shell.style.height = Math.round(baseH * scale) + 'px';
+        slide.style.transform = 'scale(' + scale + ')';
+      });
+    }
+
     function goToSlide(idx) {
-      if (idx < 0 || idx >= slides.length) return;
+      if (idx < 0 || idx >= shells.length) return;
       ${isPresentation ? `
-      slides.forEach((s, i) => s.classList.toggle('active', i === idx));
+      shells.forEach((s, i) => s.classList.toggle('active', i === idx));
       current = idx;
       const c = document.getElementById('deckCounter');
-      if (c) c.textContent = (idx + 1) + ' / ' + slides.length;
+      if (c) c.textContent = (idx + 1) + ' / ' + shells.length;
       const p = document.getElementById('prevBtn');
       const n = document.getElementById('nextBtn');
       if (p) p.disabled = idx === 0;
-      if (n) n.disabled = idx === slides.length - 1;` : `
-      slides[idx].scrollIntoView({ behavior: 'smooth', block: 'start' });`}
+      if (n) n.disabled = idx === shells.length - 1;
+      fitSlides();` : `
+      shells[idx].scrollIntoView({ behavior: 'smooth', block: 'start' });`}
     }
     function prevSlide() { goToSlide(current - 1); }
     function nextSlide() { goToSlide(current + 1); }
+    window.addEventListener('resize', fitSlides);
+    window.addEventListener('orientationchange', fitSlides);
     ${isPresentation ? `
+    let touchStartX = 0;
+    let touchStartY = 0;
+    document.addEventListener('touchstart', (e) => {
+      if (e.touches.length === 1) {
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+      }
+    }, { passive: true });
+    document.addEventListener('touchend', (e) => {
+      if (e.changedTouches.length !== 1) return;
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      const dy = e.changedTouches[0].clientY - touchStartY;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+        if (dx < 0) nextSlide();
+        else prevSlide();
+      }
+    }, { passive: true });
     document.addEventListener('keydown', (e) => {
       if (e.key === 'ArrowRight' || e.key === ' ') nextSlide();
       if (e.key === 'ArrowLeft') prevSlide();
     });
-    goToSlide(0);` : ""}
+    goToSlide(0);` : "fitSlides();"}
   <\/script>
 </body>
 </html>`;
+}
+async function buildMultiPageHtmlFiles(project, resolveAsset = defaultAssetResolver) {
+	const pageIndexMap = /* @__PURE__ */ new Map();
+	const pageFileMap = /* @__PURE__ */ new Map();
+	const usedFiles = /* @__PURE__ */ new Set(["index.html"]);
+	const fileNames = project.pages.map((page, index) => {
+		pageIndexMap.set(page.id, index);
+		if (index === 0) {
+			pageFileMap.set(page.id, "index.html");
+			return "index.html";
+		}
+		const base = slugify(page.title) || `page-${index + 1}`;
+		let candidate = `${base}.html`;
+		let suffix = 2;
+		while (usedFiles.has(candidate)) {
+			candidate = `${base}-${suffix}.html`;
+			suffix++;
+		}
+		usedFiles.add(candidate);
+		pageFileMap.set(page.id, candidate);
+		return candidate;
+	});
+	const isPresentation = project.mode === "presentation";
+	const total = project.pages.length;
+	return Promise.all(project.pages.map(async (page, index) => {
+		const fileName = fileNames[index];
+		const prevFile = index > 0 ? fileNames[index - 1] : "";
+		const nextFile = index < total - 1 ? fileNames[index + 1] : "";
+		const bgImg = page.bgImage || page.bgMediaId ? await resolveAsset({
+			src: page.bgImage || void 0,
+			mediaId: page.bgMediaId,
+			fileName: page.bgFileName || `${slugify(page.title)}-bg`,
+			kind: "image"
+		}) : "";
+		const bgStyle = bgImg ? `background:${page.bgColor} url('${escapeHtml(bgImg)}') center / cover no-repeat;` : `background:${page.bgColor};`;
+		const frames = await Promise.all(page.frames.map((f) => renderFrameHtml(f, pageIndexMap, resolveAsset, pageFileMap)));
+		return {
+			fileName,
+			html: `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>${escapeHtml(total > 1 ? `${page.title} — ${project.title}` : project.title)}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; }
+    html, body { max-width: 100%; overflow-x: hidden; }
+    body {
+      margin: 0;
+      padding: ${total > 1 || isPresentation ? "24px 24px 76px" : "24px"};
+      background: ${isPresentation ? "#0f172a" : "#f1f5f9"};
+      font-family: 'DM Sans', system-ui, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      ${isPresentation ? "justify-content: center;" : ""}
+      gap: 28px;
+      min-height: 100vh;
+    }
+    .slide-shell {
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.22);
+      border-radius: 6px;
+      flex-shrink: 0;
+      display: block;
+    }
+    .slide-page {
+      position: relative;
+      overflow: hidden;
+      transform-origin: top left;
+      display: block;
+    }
+    .frame { position: absolute; overflow: hidden; }
+    .frame-link { display: block; width: 100%; height: 100%; color: inherit; text-decoration: none; }
+    .frame-text { width: 100%; height: 100%; padding: 14px; display: flex; align-items: center; white-space: pre-wrap; word-break: break-word; }
+    .frame-text.md-prose { display: block; overflow: auto; white-space: normal; }
+    .md-prose h1, .md-prose h2, .md-prose h3 { font-family: 'Plus Jakarta Sans', sans-serif; margin: 0.3em 0; }
+    .md-prose p { margin: 0.35em 0; line-height: 1.5; }
+    .md-prose ul, .md-prose ol { margin: 0.35em 0; padding-left: 1.4em; }
+    .frame-image img { width: 100%; height: 100%; display: block; }
+    .frame-video video, .frame-video iframe { width: 100%; height: 100%; border: 0; display: block; object-fit: cover; }
+    .frame-audio { width: 100%; height: 100%; padding: 12px 16px; display: flex; flex-direction: column; justify-content: center; gap: 8px; }
+    .audio-title { font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 14px; color: #0f172a; }
+    .audio-artist { font-size: 12px; color: #64748b; }
+    .frame-audio audio { width: 100%; height: 34px; }
+    .frame-nav { display: flex; align-items: center; width: 100%; height: 100%; }
+    .frame-nav a { flex: 1; display: flex; align-items: center; justify-content: center; height: 100%; text-decoration: none; font-weight: 600; padding: 0 12px; transition: opacity 0.15s; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .frame-nav a:hover { opacity: 0.8; }
+    .frame-table table { width: 100%; height: 100%; border-collapse: collapse; }
+    .frame-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: center; vertical-align: middle; font-size: 14px; }
+    .cell-link { display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%; height: 100%; color: inherit; text-decoration: none; transition: opacity 0.15s; }
+    .cell-link:hover { opacity: 0.8; }
+    ${total > 1 ? `
+    .deck-controls {
+      position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%);
+      display: flex; align-items: center; gap: 12px; white-space: nowrap;
+      background: rgba(15, 23, 42, 0.92); color: #fff;
+      padding: 8px 16px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.14);
+      backdrop-filter: blur(8px); z-index: 999;
+    }
+    .deck-btn {
+      background: #2563eb; color: #fff; border: none; border-radius: 6px;
+      padding: 6px 14px; font-weight: 600; text-decoration: none; font-size: 13px;
+      display: inline-block;
+    }
+    .deck-btn.disabled { opacity: 0.4; pointer-events: none; }
+    .deck-counter { font-size: 13px; font-variant-numeric: tabular-nums; min-width: 56px; text-align: center; }` : ""}
+    @media (max-width: 640px) {
+      body {
+        padding: ${total > 1 || isPresentation ? "12px 8px 72px" : "12px 8px"};
+        gap: 16px;
+      }
+      .deck-controls {
+        bottom: 12px;
+        padding: 6px 10px;
+        gap: 8px;
+      }
+      .deck-btn {
+        padding: 6px 10px;
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="slide-shell active" data-w="${page.width}" data-h="${page.height}">
+    <section id="slide-${index + 1}" class="slide-page" style="width:${page.width}px;height:${page.height}px;${bgStyle}">
+      ${frames.join("\n      ")}
+    </section>
+  </div>
+  ${total > 1 ? `
+  <div class="deck-controls">
+    <a class="deck-btn${prevFile ? "" : " disabled"}" href="${prevFile ? `./${escapeHtml(prevFile)}` : "#"}">← Prev</a>
+    <span class="deck-counter">${index + 1} / ${total}</span>
+    <a class="deck-btn${nextFile ? "" : " disabled"}" href="${nextFile ? `./${escapeHtml(nextFile)}` : "#"}">Next →</a>
+  </div>` : ""}
+  <script>
+    function fitSlides() {
+      const vw = document.documentElement.clientWidth || window.innerWidth;
+      const vh = document.documentElement.clientHeight || window.innerHeight;
+      const isMobile = vw < 640;
+      const padX = isMobile ? 16 : 48;
+      const padY = isMobile ? 88 : 112;
+
+      document.querySelectorAll('.slide-shell').forEach((shell) => {
+        const slide = shell.querySelector('.slide-page');
+        if (!slide) return;
+        const baseW = Number(shell.getAttribute('data-w')) || slide.offsetWidth || 1200;
+        const baseH = Number(shell.getAttribute('data-h')) || slide.offsetHeight || 675;
+        const scaleW = (vw - padX) / baseW;
+        const scale = ${isPresentation ? "Math.max(0.15, Math.min(1, scaleW, (vh - padY) / baseH))" : "Math.max(0.15, Math.min(1, scaleW))"};
+        shell.style.width = Math.round(baseW * scale) + 'px';
+        shell.style.height = Math.round(baseH * scale) + 'px';
+        slide.style.transform = 'scale(' + scale + ')';
+      });
+    }
+
+    window.addEventListener('resize', fitSlides);
+    window.addEventListener('orientationchange', fitSlides);
+    fitSlides();
+    ${total > 1 ? `
+    const prevHref = ${prevFile ? JSON.stringify(`./${prevFile}`) : "null"};
+    const nextHref = ${nextFile ? JSON.stringify(`./${nextFile}`) : "null"};
+    let touchStartX = 0;
+    let touchStartY = 0;
+    document.addEventListener('touchstart', (e) => {
+      if (e.touches.length === 1) {
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+      }
+    }, { passive: true });
+    document.addEventListener('touchend', (e) => {
+      if (e.changedTouches.length !== 1) return;
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      const dy = e.changedTouches[0].clientY - touchStartY;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+        if (dx < 0 && nextHref) window.location.href = nextHref;
+        else if (dx > 0 && prevHref) window.location.href = prevHref;
+      }
+    }, { passive: true });
+    document.addEventListener('keydown', (e) => {
+      if ((e.key === 'ArrowRight' || e.key === ' ') && nextHref) window.location.href = nextHref;
+      if (e.key === 'ArrowLeft' && prevHref) window.location.href = prevHref;
+    });` : ""}
+  <\/script>
+</body>
+</html>`
+		};
+	}));
 }
 async function exportProjectAsHtml(project) {
 	downloadTextFile(await buildStandaloneHtml(project), "text/html", `${slugify(project.title)}.html`);
@@ -19075,7 +19895,7 @@ async function buildPackagedProject(project) {
 	};
 	return {
 		rootSlug,
-		indexHtml: await buildStandaloneHtml(project, resolveForPackage),
+		htmlPages: await buildMultiPageHtmlFiles(project, resolveForPackage),
 		projectJson: JSON.stringify(packagedProject, null, 2),
 		files
 	};
@@ -19086,7 +19906,7 @@ async function exportProjectAsZip(project) {
 	const root = zip.folder(pkg.rootSlug);
 	if (!root) throw new Error("Unable to initialize ZIP archive folder.");
 	for (const sub of ASSET_SUBFOLDERS) root.folder(`assets/${sub}`);
-	root.file("index.html", pkg.indexHtml);
+	for (const page of pkg.htmlPages) root.file(page.fileName, page.html);
 	root.file("project.json", pkg.projectJson);
 	for (const [relPath, blob] of pkg.files.entries()) {
 		const buffer = await blob.arrayBuffer();
@@ -19118,7 +19938,7 @@ async function saveProjectToDirectory(project) {
 		await writable.write(data);
 		await writable.close();
 	};
-	await writeFile(projectDir, "index.html", pkg.indexHtml);
+	for (const page of pkg.htmlPages) await writeFile(projectDir, page.fileName, page.html);
 	await writeFile(projectDir, "project.json", pkg.projectJson);
 	for (const [relPath, blob] of pkg.files.entries()) {
 		const parts = relPath.split("/");
@@ -19662,6 +20482,21 @@ var ArrowUp = createLucideIcon("arrow-up", [["path", {
 var Bold = createLucideIcon("bold", [["path", {
 	d: "M6 12h9a4 4 0 0 1 0 8H7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h7a4 4 0 0 1 0 8",
 	key: "mg9rjx"
+}]]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
+var Camera = createLucideIcon("camera", [["path", {
+	d: "M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z",
+	key: "18u6gg"
+}], ["circle", {
+	cx: "12",
+	cy: "13",
+	r: "3",
+	key: "1vg3eu"
 }]]);
 /**
 * @license lucide-react v0.546.0 - ISC
@@ -20503,7 +21338,7 @@ var require_react_jsx_runtime_production = /* @__PURE__ */ __commonJSMin(((expor
 var import_jsx_runtime = (/* @__PURE__ */ __commonJSMin(((exports, module) => {
 	module.exports = require_react_jsx_runtime_production();
 })))();
-var TopBar = ({ lang, projectTitle, mode, zoom, showGrid, snapEnabled, gridSize, snapSize, canUndo, canRedo, hasSelection, onChangeLang, onChangeMode, onNewProject, onLoadShowcase, onExportHtml, onExportZip, onSaveFolder, onDownloadApp, onSaveJson, onOpenJson, onClearPage, onUndo, onRedo, onDuplicate, onDelete, onZoomIn, onZoomOut, onZoomFit, onToggleGrid, onToggleSnap, onChangeGridSize, onChangeSnapSize, onOpenHelp, onOpenPresenter }) => {
+var TopBar = ({ lang, projectTitle, mode, zoom, showGrid, snapEnabled, gridSize, snapSize, canUndo, canRedo, hasSelection, onChangeLang, onChangeMode, onNewProject, onLoadShowcase, onLoadPizzaRecipe, onExportHtml, onExportZip, onSaveFolder, onDownloadApp, onSaveJson, onOpenJson, onClearPage, onUndo, onRedo, onDuplicate, onDelete, onZoomIn, onZoomOut, onZoomFit, onToggleGrid, onToggleSnap, onChangeGridSize, onChangeSnapSize, onOpenHelp, onOpenPresenter }) => {
 	const tr = t(lang);
 	const [openMenu, setOpenMenu] = (0, import_react.useState)(null);
 	const menuRef = (0, import_react.useRef)(null);
@@ -20518,21 +21353,27 @@ var TopBar = ({ lang, projectTitle, mode, zoom, showGrid, snapEnabled, gridSize,
 		className: "shrink-0 select-none z-30",
 		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 			ref: menuRef,
-			className: "h-11 bg-slate-900 text-white px-4 flex items-center justify-between gap-6",
+			className: "h-11 bg-slate-900 text-white px-2.5 sm:px-4 flex items-center justify-between gap-2 sm:gap-6",
 			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "flex items-center gap-6 min-w-0",
-				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-					className: "font-display font-bold text-sm tracking-tight whitespace-nowrap shrink-0",
-					children: tr.appName
+				className: "flex items-center gap-2 sm:gap-6 min-w-0",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+					className: "font-display font-bold text-xs sm:text-sm tracking-tight whitespace-nowrap shrink-0",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+						className: "sm:hidden",
+						children: "Studio"
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+						className: "hidden sm:inline",
+						children: tr.appName
+					})]
 				}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("nav", {
-					className: "flex items-center gap-1 text-xs font-medium text-slate-300",
+					className: "flex items-center gap-0.5 sm:gap-1 text-[11px] sm:text-xs font-medium text-slate-300",
 					children: [
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 							className: "relative",
 							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 								type: "button",
 								onClick: () => setOpenMenu((m) => m === "file" ? null : "file"),
-								className: `px-2.5 py-1.5 rounded hover:bg-slate-800 hover:text-white transition-colors whitespace-nowrap ${openMenu === "file" ? "bg-slate-800 text-white" : ""}`,
+								className: `px-1.5 sm:px-2.5 py-1.5 rounded hover:bg-slate-800 hover:text-white transition-colors whitespace-nowrap ${openMenu === "file" ? "bg-slate-800 text-white" : ""}`,
 								children: tr.file
 							}), openMenu === "file" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 								className: "absolute left-0 top-full mt-1 w-56 bg-white text-slate-800 border border-slate-200 rounded-lg shadow-xl py-1.5 z-50",
@@ -20563,6 +21404,15 @@ var TopBar = ({ lang, projectTitle, mode, zoom, showGrid, snapEnabled, gridSize,
 										},
 										className: "w-full px-3 py-1.5 text-left text-xs hover:bg-blue-50 hover:text-blue-700 text-blue-700 font-medium",
 										children: tr.openSourceDeck
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+										type: "button",
+										onClick: () => {
+											setOpenMenu(null);
+											onLoadPizzaRecipe();
+										},
+										className: "w-full px-3 py-1.5 text-left text-xs hover:bg-amber-50 hover:text-amber-800 text-amber-700 font-medium",
+										children: tr.pizzaRecipe
 									}),
 									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "my-1 border-t border-slate-100" }),
 									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
@@ -20640,7 +21490,7 @@ var TopBar = ({ lang, projectTitle, mode, zoom, showGrid, snapEnabled, gridSize,
 							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 								type: "button",
 								onClick: () => setOpenMenu((m) => m === "edit" ? null : "edit"),
-								className: `px-2.5 py-1.5 rounded hover:bg-slate-800 hover:text-white transition-colors whitespace-nowrap ${openMenu === "edit" ? "bg-slate-800 text-white" : ""}`,
+								className: `px-1.5 sm:px-2.5 py-1.5 rounded hover:bg-slate-800 hover:text-white transition-colors whitespace-nowrap ${openMenu === "edit" ? "bg-slate-800 text-white" : ""}`,
 								children: tr.edit
 							}), openMenu === "edit" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 								className: "absolute left-0 top-full mt-1 w-52 bg-white text-slate-800 border border-slate-200 rounded-lg shadow-xl py-1.5 z-50",
@@ -20706,7 +21556,7 @@ var TopBar = ({ lang, projectTitle, mode, zoom, showGrid, snapEnabled, gridSize,
 							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 								type: "button",
 								onClick: () => setOpenMenu((m) => m === "view" ? null : "view"),
-								className: `px-2.5 py-1.5 rounded hover:bg-slate-800 hover:text-white transition-colors whitespace-nowrap ${openMenu === "view" ? "bg-slate-800 text-white" : ""}`,
+								className: `px-1.5 sm:px-2.5 py-1.5 rounded hover:bg-slate-800 hover:text-white transition-colors whitespace-nowrap ${openMenu === "view" ? "bg-slate-800 text-white" : ""}`,
 								children: tr.view
 							}), openMenu === "view" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 								className: "absolute left-0 top-full mt-1 w-48 bg-white text-slate-800 border border-slate-200 rounded-lg shadow-xl py-1.5 z-50",
@@ -20763,13 +21613,17 @@ var TopBar = ({ lang, projectTitle, mode, zoom, showGrid, snapEnabled, gridSize,
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 							type: "button",
 							onClick: onOpenHelp,
-							className: "px-2.5 py-1.5 rounded hover:bg-slate-800 hover:text-white transition-colors inline-flex items-center gap-1 whitespace-nowrap",
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CircleQuestionMark, { className: "w-3.5 h-3.5" }), tr.help]
+							className: "px-1.5 sm:px-2.5 py-1.5 rounded hover:bg-slate-800 hover:text-white transition-colors inline-flex items-center gap-1 whitespace-nowrap",
+							title: tr.help,
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CircleQuestionMark, { className: "w-3.5 h-3.5" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+								className: "hidden sm:inline",
+								children: tr.help
+							})]
 						})
 					]
 				})]
 			}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "flex items-center gap-3 shrink-0",
+				className: "flex items-center gap-1.5 sm:gap-3 shrink-0",
 				children: [
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 						className: "hidden lg:inline text-xs text-slate-400 truncate max-w-[200px]",
@@ -20780,20 +21634,23 @@ var TopBar = ({ lang, projectTitle, mode, zoom, showGrid, snapEnabled, gridSize,
 						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 							type: "button",
 							onClick: () => onChangeLang("en"),
-							className: `px-2 py-0.5 rounded font-medium transition-colors ${lang === "en" ? "bg-slate-700 text-white" : "text-slate-400 hover:text-white"}`,
+							className: `px-1.5 sm:px-2 py-0.5 rounded font-medium transition-colors ${lang === "en" ? "bg-slate-700 text-white" : "text-slate-400 hover:text-white"}`,
 							children: "EN"
 						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 							type: "button",
 							onClick: () => onChangeLang("ro"),
-							className: `px-2 py-0.5 rounded font-medium transition-colors ${lang === "ro" ? "bg-slate-700 text-white" : "text-slate-400 hover:text-white"}`,
+							className: `px-1.5 sm:px-2 py-0.5 rounded font-medium transition-colors ${lang === "ro" ? "bg-slate-700 text-white" : "text-slate-400 hover:text-white"}`,
 							children: "RO"
 						})]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 						type: "button",
 						onClick: onOpenPresenter,
-						className: "inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold bg-blue-600 hover:bg-blue-500 text-white rounded-md transition-colors whitespace-nowrap",
-						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Play, { className: "w-3.5 h-3.5" }), mode === "presentation" ? tr.present : tr.preview]
+						className: "inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 text-xs font-semibold bg-blue-600 hover:bg-blue-500 text-white rounded-md transition-colors whitespace-nowrap",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Play, { className: "w-3.5 h-3.5" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+							className: "hidden xs:inline sm:inline",
+							children: mode === "presentation" ? tr.present : tr.preview
+						})]
 					})
 				]
 			})]
@@ -20976,7 +21833,7 @@ var FRAME_DOT_COLOR = {
 	nav: "bg-cyan-600",
 	shape: "bg-slate-500"
 };
-var LeftRail = ({ lang, mode, pages, activePageId, frames, selectedId, drawMode, onSelectPage, onAddPage, onDuplicatePage, onDeletePage, onMovePage, onToggleDrawMode, onQuickInsertFrame, onSelectFrame, onDoubleClickFrame }) => {
+var LeftRail = ({ lang, mode, pages, activePageId, frames, selectedId, drawMode, onSelectPage, onAddPage, onDuplicatePage, onDeletePage, onMovePage, onToggleDrawMode, onQuickInsertFrame, onSelectFrame, onDoubleClickFrame, className = "" }) => {
 	const tr = t(lang);
 	const tools = [
 		{
@@ -21029,7 +21886,7 @@ var LeftRail = ({ lang, mode, pages, activePageId, frames, selectedId, drawMode,
 		}
 	];
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("aside", {
-		className: "w-[264px] shrink-0 bg-white border-r border-slate-200 flex flex-col min-h-0 select-none",
+		className: `w-full lg:w-[264px] shrink-0 bg-white border-r border-slate-200 flex-col min-h-0 select-none ${className}`,
 		children: [
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 				className: "p-3 border-b border-slate-200",
@@ -21910,7 +22767,7 @@ var CanvasStage = ({ page, zoom, showGrid, snapEnabled, gridSize, snapSize, draw
 	const scaledW = Math.round(page.width * zoom);
 	const scaledH = Math.round(page.height * zoom);
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-		className: "flex-1 min-w-0 overflow-auto studio-grid-bg p-8 flex",
+		className: "flex-1 min-w-0 overflow-auto studio-grid-bg p-3 sm:p-8 flex",
 		onMouseMove: (e) => {
 			if (!dragState) {
 				const pt = clientToCanvas(e.clientX, e.clientY);
@@ -22035,10 +22892,11 @@ var FONT_FAMILIES = [
 	"Verdana",
 	"Courier New"
 ];
-var RightInspector = ({ lang, projectTitle, pages, activePage, selectedFrame, onUpdateProjectTitle, onUpdatePage, onUploadBgImage, onClearPageFrames, onUpdateFrame, onUploadFrameMedia, onAttachLinkFile, onLoadTextFile, onOpenTableEditor, onOpenNavEditor, onApplyTableDimensions, onLayerAction, onDuplicateFrame, onDeleteFrame, onJumpToPage }) => {
+var RightInspector = ({ lang, projectTitle, pages, activePage, selectedFrame, onUpdateProjectTitle, onUpdatePage, onUploadBgImage, onClearPageFrames, onUpdateFrame, onUploadFrameMedia, onAttachLinkFile, onLoadTextFile, onOpenTableEditor, onOpenNavEditor, onApplyTableDimensions, onLayerAction, onDuplicateFrame, onDeleteFrame, onJumpToPage, className = "" }) => {
 	const tr = t(lang);
 	const bgInputRef = (0, import_react.useRef)(null);
 	const mediaInputRef = (0, import_react.useRef)(null);
+	const cameraInputRef = (0, import_react.useRef)(null);
 	const textFileRef = (0, import_react.useRef)(null);
 	const linkFileRef = (0, import_react.useRef)(null);
 	const f = selectedFrame;
@@ -22064,7 +22922,7 @@ var RightInspector = ({ lang, projectTitle, pages, activePage, selectedFrame, on
 		document.body.removeChild(a);
 	};
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("aside", {
-		className: "w-[292px] shrink-0 bg-white border-l border-slate-200 overflow-y-auto p-3.5 select-none",
+		className: `w-full lg:w-[292px] shrink-0 bg-white border-l border-slate-200 overflow-y-auto p-3.5 select-none ${className}`,
 		children: !f ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 			className: "space-y-4",
 			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
@@ -22514,11 +23372,20 @@ var RightInspector = ({ lang, projectTitle, pages, activePage, selectedFrame, on
 							className: "text-xs font-semibold text-slate-500",
 							children: tr.imageSection
 						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
-							type: "button",
-							onClick: () => mediaInputRef.current?.click(),
-							className: "w-full inline-flex items-center justify-center gap-1.5 px-3 py-1.5 text-xs font-medium bg-emerald-600 text-white rounded-md hover:bg-emerald-700",
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Upload, { className: "w-3.5 h-3.5" }), tr.uploadImage]
+						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "flex items-center gap-1.5",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+								type: "button",
+								onClick: () => mediaInputRef.current?.click(),
+								className: "flex-1 inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 text-xs font-medium bg-emerald-600 text-white rounded-md hover:bg-emerald-700",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Upload, { className: "w-3.5 h-3.5" }), tr.uploadImage]
+							}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+								type: "button",
+								onClick: () => cameraInputRef.current?.click(),
+								className: "inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 text-xs font-medium bg-slate-800 text-white rounded-md hover:bg-slate-900 shrink-0",
+								title: tr.takePhoto,
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Camera, { className: "w-3.5 h-3.5" }), tr.takePhoto]
+							})]
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
 							type: "text",
@@ -22704,21 +23571,31 @@ var RightInspector = ({ lang, projectTitle, pages, activePage, selectedFrame, on
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 							className: "flex items-center gap-1.5",
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
-								type: "button",
-								onClick: () => mediaInputRef.current?.click(),
-								className: "flex-1 inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 text-xs font-medium bg-emerald-600 text-white rounded-md hover:bg-emerald-700",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Upload, { className: "w-3.5 h-3.5" }), tr.uploadImage]
-							}), (f.src || f.mediaId) && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
-								type: "button",
-								onClick: () => onUpdateFrame(f.id, {
-									src: "",
-									mediaId: void 0,
-									srcFileName: void 0
-								}, true),
-								className: "px-2.5 py-1.5 text-xs border border-slate-200 rounded-md hover:bg-rose-50 hover:text-rose-600",
-								children: tr.clearBg
-							})]
+							children: [
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+									type: "button",
+									onClick: () => mediaInputRef.current?.click(),
+									className: "flex-1 inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 text-xs font-medium bg-emerald-600 text-white rounded-md hover:bg-emerald-700",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Upload, { className: "w-3.5 h-3.5" }), tr.uploadImage]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+									type: "button",
+									onClick: () => cameraInputRef.current?.click(),
+									className: "inline-flex items-center justify-center gap-1.5 px-2.5 py-1.5 text-xs font-medium bg-slate-800 text-white rounded-md hover:bg-slate-900 shrink-0",
+									title: tr.takePhoto,
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Camera, { className: "w-3.5 h-3.5" }), tr.takePhoto]
+								}),
+								(f.src || f.mediaId) && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+									type: "button",
+									onClick: () => onUpdateFrame(f.id, {
+										src: "",
+										mediaId: void 0,
+										srcFileName: void 0
+									}, true),
+									className: "px-2.5 py-1.5 text-xs border border-slate-200 rounded-md hover:bg-rose-50 hover:text-rose-600",
+									children: tr.clearBg
+								})
+							]
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
 							type: "text",
@@ -22733,7 +23610,7 @@ var RightInspector = ({ lang, projectTitle, pages, activePage, selectedFrame, on
 						})
 					]
 				}),
-				(f.type === "image" || f.type === "audio" || f.type === "video" || f.type === "shape") && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+				(f.type === "image" || f.type === "audio" || f.type === "video" || f.type === "shape") && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
 					ref: mediaInputRef,
 					type: "file",
 					accept: f.type === "image" || f.type === "shape" ? "image/*" : f.type === "audio" ? "audio/*" : "video/*",
@@ -22743,7 +23620,18 @@ var RightInspector = ({ lang, projectTitle, pages, activePage, selectedFrame, on
 						if (file) onUploadFrameMedia(f, file);
 						e.target.value = "";
 					}
-				}),
+				}), (f.type === "image" || f.type === "shape") && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+					ref: cameraInputRef,
+					type: "file",
+					accept: "image/*",
+					capture: "environment",
+					className: "hidden",
+					onChange: (e) => {
+						const file = e.target.files?.[0];
+						if (file) onUploadFrameMedia(f, file);
+						e.target.value = "";
+					}
+				})] }),
 				(f.type === "image" || f.type === "shape" && Boolean(f.src || f.mediaId)) && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 					className: "pt-3 border-t border-slate-200 space-y-2.5",
 					children: [
@@ -23660,9 +24548,11 @@ var PresenterModal = ({ project, initialPageId, onClose }) => {
 	const activePage = project.pages[slideIdx] || project.pages[0];
 	const scale = (0, import_react.useMemo)(() => {
 		if (!activePage) return 1;
-		const maxW = viewport.w - 64;
-		const maxH = viewport.h - 130;
-		return Math.min(1, maxW / activePage.width, maxH / activePage.height);
+		const padW = viewport.w < 640 ? 20 : 64;
+		const padH = viewport.w < 640 ? 116 : 130;
+		const maxW = viewport.w - padW;
+		const maxH = viewport.h - padH;
+		return Math.max(.15, Math.min(1, maxW / activePage.width, maxH / activePage.height));
 	}, [activePage, viewport]);
 	const handleNavigatePage = (pageId) => {
 		const idx = project.pages.findIndex((p) => p.id === pageId);
@@ -23677,30 +24567,30 @@ var PresenterModal = ({ project, initialPageId, onClose }) => {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 		className: "fixed inset-0 z-50 bg-slate-950/95 flex flex-col",
 		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-			className: "h-12 px-5 border-b border-white/10 flex items-center justify-between text-white shrink-0",
+			className: "h-12 px-3 sm:px-5 border-b border-white/10 flex items-center justify-between gap-2 text-white shrink-0",
 			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "flex items-center gap-3 min-w-0",
+				className: "flex items-center gap-2 sm:gap-3 min-w-0",
 				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-					className: "text-sm font-semibold truncate",
+					className: "text-xs sm:text-sm font-semibold truncate",
 					children: project.title
 				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-					className: "text-xs text-slate-400",
+					className: "text-[11px] sm:text-xs text-slate-400 truncate hidden sm:inline",
 					children: project.mode === "presentation" ? `${slideIdx + 1} / ${project.pages.length} · ${activePage?.title}` : `${project.pages.length} Page(s)`
 				})]
 			}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 				type: "button",
 				onClick: onClose,
-				className: "inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium bg-white/10 hover:bg-white/20 rounded-md transition-colors",
+				className: "inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 text-xs font-medium bg-white/10 hover:bg-white/20 rounded-md transition-colors shrink-0",
 				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(X, { className: "w-4 h-4" }), "Exit Preview"]
 			})]
 		}), project.mode === "presentation" ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-			className: "flex-1 flex flex-col items-center justify-center p-6 overflow-hidden",
+			className: "flex-1 flex flex-col items-center justify-center p-2.5 sm:p-6 overflow-hidden",
 			children: [activePage && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(PreviewPageCanvas, {
 				page: activePage,
 				scale,
 				onNavigatePage: handleNavigatePage
 			}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "mt-5 flex items-center gap-3 bg-slate-900 border border-white/15 px-4 py-2 rounded-xl text-white",
+				className: "mt-4 sm:mt-5 flex items-center gap-2 sm:gap-3 bg-slate-900 border border-white/15 px-3 sm:px-4 py-2 rounded-xl text-white",
 				children: [
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 						type: "button",
@@ -23727,9 +24617,10 @@ var PresenterModal = ({ project, initialPageId, onClose }) => {
 				]
 			})]
 		}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-			className: "flex-1 overflow-y-auto p-6 flex flex-col items-center gap-8",
+			className: "flex-1 overflow-y-auto p-3 sm:p-6 flex flex-col items-center gap-4 sm:gap-8",
 			children: project.pages.map((page) => {
-				const pageScale = Math.min(1, (viewport.w - 80) / page.width);
+				const padW = viewport.w < 640 ? 24 : 80;
+				const pageScale = Math.max(.15, Math.min(1, (viewport.w - padW) / page.width));
 				return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 					id: `preview-page-${page.id}`,
 					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(PreviewPageCanvas, {
@@ -23751,6 +24642,14 @@ function loadInitialProject() {
 	} catch {}
 	return createBlankProject("presentation");
 }
+function computeFitZoom(pageW, pageH) {
+	if (typeof window === "undefined") return .7;
+	const isDesktop = window.innerWidth >= 1024;
+	const availW = isDesktop ? window.innerWidth - 600 : window.innerWidth - 32;
+	const availH = isDesktop ? window.innerHeight - 160 : window.innerHeight - 210;
+	const fit = Math.min(.95, availW / (pageW || 1200), availH / (pageH || 675));
+	return Math.max(.2, Number(fit.toFixed(2)));
+}
 function App() {
 	const [project, setProject] = (0, import_react.useState)(loadInitialProject);
 	const [undoStack, setUndoStack] = (0, import_react.useState)([]);
@@ -23758,11 +24657,11 @@ function App() {
 	const [selectedId, setSelectedId] = (0, import_react.useState)(null);
 	const [inlineEditId, setInlineEditId] = (0, import_react.useState)(null);
 	const [drawMode, setDrawMode] = (0, import_react.useState)(null);
+	const [mobilePanel, setMobilePanel] = (0, import_react.useState)("canvas");
 	const [zoom, setZoom] = (0, import_react.useState)(() => {
 		const initial = loadInitialProject();
 		const first = initial.pages.find((p) => p.id === initial.activePageId) || initial.pages[0];
-		const availW = typeof window !== "undefined" ? window.innerWidth - 610 : 830;
-		return Math.max(.4, Math.min(.9, Number((availW / (first?.width || 1200)).toFixed(2))));
+		return computeFitZoom(first?.width || 1200, first?.height || 675);
 	});
 	const [showGrid, setShowGrid] = (0, import_react.useState)(true);
 	const [snapEnabled, setSnapEnabled] = (0, import_react.useState)(true);
@@ -23880,6 +24779,7 @@ function App() {
 			w: defaultW,
 			h: defaultH
 		});
+		setMobilePanel("canvas");
 	}, [
 		activePage.height,
 		activePage.width,
@@ -24137,13 +25037,28 @@ function App() {
 					const fresh = createBlankProject(mode);
 					commitProjectChange(() => fresh);
 					setSelectedId(null);
+					const p = fresh.pages[0];
+					if (p) setZoom(computeFitZoom(p.width, p.height));
+					setMobilePanel("canvas");
 					notify(`Created blank ${mode} project (10px grid)`);
 				},
 				onLoadShowcase: () => {
 					const showcase = createOpenSourceShowcaseProject();
 					commitProjectChange(() => showcase);
 					setSelectedId(null);
+					const p = showcase.pages[0];
+					if (p) setZoom(computeFitZoom(p.width, p.height));
+					setMobilePanel("canvas");
 					notify("Loaded 6-slide Open Source Showcase (YouTube & GitHub)");
+				},
+				onLoadPizzaRecipe: () => {
+					const recipe = createMushroomPizzaProject();
+					commitProjectChange(() => recipe);
+					setSelectedId(null);
+					const p = recipe.pages[0];
+					if (p) setZoom(computeFitZoom(p.width, p.height));
+					setMobilePanel("canvas");
+					notify("Loaded Rețetă: Pizza cu Ciuperci (3 slides)");
 				},
 				onExportHtml: async () => {
 					await exportProjectAsHtml(project);
@@ -24186,12 +25101,9 @@ function App() {
 				onDuplicate: handleDuplicateSelected,
 				onDelete: handleDeleteSelected,
 				onZoomIn: () => setZoom((z) => Math.min(2.5, Number((z + .15).toFixed(2)))),
-				onZoomOut: () => setZoom((z) => Math.max(.25, Number((z - .15).toFixed(2)))),
+				onZoomOut: () => setZoom((z) => Math.max(.2, Number((z - .15).toFixed(2)))),
 				onZoomFit: () => {
-					const availableW = window.innerWidth - 590;
-					const availableH = window.innerHeight - 160;
-					const fit = Math.min(1, availableW / activePage.width, availableH / activePage.height);
-					setZoom(Math.max(.3, Number(fit.toFixed(2))));
+					setZoom(computeFitZoom(activePage.width, activePage.height));
 				},
 				onToggleGrid: () => setShowGrid((g) => !g),
 				onToggleSnap: () => setSnapEnabled((s) => !s),
@@ -24206,10 +25118,33 @@ function App() {
 				onOpenHelp: () => setShowHelp(true),
 				onOpenPresenter: () => setShowPresenter(true)
 			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+				className: "lg:hidden bg-slate-100 border-b border-slate-200 px-2.5 py-1.5 flex items-center gap-1.5 shrink-0",
+				children: [
+					{
+						id: "pages",
+						label: tr.mobilePages
+					},
+					{
+						id: "canvas",
+						label: tr.mobileCanvas
+					},
+					{
+						id: "inspector",
+						label: tr.mobileProps
+					}
+				].map((tab) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+					type: "button",
+					onClick: () => setMobilePanel(tab.id),
+					className: `flex-1 py-1.5 px-2 text-xs font-semibold rounded-md transition-colors ${mobilePanel === tab.id ? "bg-slate-900 text-white shadow-sm" : "bg-white text-slate-600 border border-slate-200"}`,
+					children: tab.label
+				}, tab.id))
+			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 				className: "flex-1 flex min-h-0",
 				children: [
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(LeftRail, {
+						className: mobilePanel === "pages" ? "flex" : "hidden lg:flex",
 						lang,
 						mode: project.mode,
 						pages: project.pages,
@@ -24224,12 +25159,16 @@ function App() {
 							}));
 							setSelectedId(null);
 							setInlineEditId(null);
+							setMobilePanel("canvas");
 						},
 						onAddPage: handleAddPage,
 						onDuplicatePage: handleDuplicatePage,
 						onDeletePage: handleDeletePage,
 						onMovePage: handleMovePage,
-						onToggleDrawMode: (mode) => setDrawMode((m) => m === mode ? null : mode),
+						onToggleDrawMode: (mode) => {
+							setDrawMode((m) => m === mode ? null : mode);
+							setMobilePanel("canvas");
+						},
 						onQuickInsertFrame: handleQuickInsertFrame,
 						onSelectFrame: (id) => {
 							setSelectedId(id);
@@ -24237,38 +25176,42 @@ function App() {
 						},
 						onDoubleClickFrame: handleDoubleClickFrame
 					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CanvasStage, {
-						page: activePage,
-						zoom,
-						showGrid,
-						snapEnabled,
-						gridSize,
-						snapSize,
-						drawMode,
-						selectedId,
-						inlineEditId,
-						onSelectFrame: (id) => {
-							setSelectedId(id);
-							if (id !== inlineEditId) setInlineEditId(null);
-						},
-						onUpdateFrame: updateFrame,
-						onCreateFrameByDrag: insertFrame,
-						onDoubleClickFrame: handleDoubleClickFrame,
-						onFinishInlineEdit: (id, content) => {
-							updateFrame(id, { content }, true);
-							setInlineEditId(null);
-						},
-						onOpenQuickMedia: handleOpenQuickMedia,
-						onCursorMove: setCursorPos,
-						onJumpToPage: (pageId) => {
-							setProject((prev) => ({
-								...prev,
-								activePageId: pageId
-							}));
-							setSelectedId(null);
-						}
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+						className: mobilePanel === "canvas" ? "flex flex-1 min-w-0 min-h-0" : "hidden lg:flex lg:flex-1 lg:min-w-0 lg:min-h-0",
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CanvasStage, {
+							page: activePage,
+							zoom,
+							showGrid,
+							snapEnabled,
+							gridSize,
+							snapSize,
+							drawMode,
+							selectedId,
+							inlineEditId,
+							onSelectFrame: (id) => {
+								setSelectedId(id);
+								if (id !== inlineEditId) setInlineEditId(null);
+							},
+							onUpdateFrame: updateFrame,
+							onCreateFrameByDrag: insertFrame,
+							onDoubleClickFrame: handleDoubleClickFrame,
+							onFinishInlineEdit: (id, content) => {
+								updateFrame(id, { content }, true);
+								setInlineEditId(null);
+							},
+							onOpenQuickMedia: handleOpenQuickMedia,
+							onCursorMove: setCursorPos,
+							onJumpToPage: (pageId) => {
+								setProject((prev) => ({
+									...prev,
+									activePageId: pageId
+								}));
+								setSelectedId(null);
+							}
+						})
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(RightInspector, {
+						className: mobilePanel === "inspector" ? "block" : "hidden lg:block",
 						lang,
 						projectTitle: project.title,
 						pages: project.pages,
@@ -24393,11 +25336,17 @@ function App() {
 							const imported = await importProjectZip(file);
 							commitProjectChange(() => imported);
 							setSelectedId(null);
+							const p = imported.pages.find((pg) => pg.id === imported.activePageId) || imported.pages[0];
+							if (p) setZoom(computeFitZoom(p.width, p.height));
+							setMobilePanel("canvas");
 							notify(`Opened archive: ${imported.title}`);
 						} else {
 							const imported = parseProjectJson(await file.text());
 							commitProjectChange(() => imported);
 							setSelectedId(null);
+							const p = imported.pages.find((pg) => pg.id === imported.activePageId) || imported.pages[0];
+							if (p) setZoom(computeFitZoom(p.width, p.height));
+							setMobilePanel("canvas");
 							notify(`Opened ${imported.title}`);
 						}
 					} catch (err) {
