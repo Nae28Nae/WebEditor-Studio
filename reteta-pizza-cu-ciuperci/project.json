@@ -1,0 +1,698 @@
+{
+  "version": 4,
+  "id": "proj_1797167965970",
+  "title": "Rețetă: Pizza cu Ciuperci",
+  "mode": "presentation",
+  "activePageId": "pizza-slide-1",
+  "gridSize": 10,
+  "snapSize": 10,
+  "pages": [
+    {
+      "id": "pizza-slide-1",
+      "title": "01. Pizza cu Ciuperci",
+      "width": 1200,
+      "height": 675,
+      "bgColor": "#fffbeb",
+      "bgImage": null,
+      "frames": [
+        {
+          "id": 1797167974611,
+          "type": "nav",
+          "shape": "rect",
+          "name": "Navigation 1",
+          "x": 40,
+          "y": 24,
+          "w": 1120,
+          "h": 48,
+          "rot": 0,
+          "opacity": 1,
+          "fill": "",
+          "borderColor": "",
+          "borderWidth": 0,
+          "radius": 10,
+          "link": "",
+          "linkTarget": "_self",
+          "navBg": "#7c2d12",
+          "navColor": "#fff7ed",
+          "fontFamily": "DM Sans",
+          "fontSize": 14,
+          "navItems": [
+            {
+              "label": "01 Pizza cu Ciuperci",
+              "href": "",
+              "target": "_self",
+              "pageId": "pizza-slide-1"
+            },
+            {
+              "label": "02 Ingrediente",
+              "href": "",
+              "target": "_self",
+              "pageId": "pizza-slide-2"
+            },
+            {
+              "label": "03 Preparare & Coacere",
+              "href": "",
+              "target": "_self",
+              "pageId": "pizza-slide-3"
+            }
+          ]
+        },
+        {
+          "id": 1797167975489,
+          "type": "shape",
+          "shape": "rect",
+          "name": "Category Badge",
+          "x": 40,
+          "y": 96,
+          "w": 300,
+          "h": 32,
+          "rot": 0,
+          "opacity": 1,
+          "fill": "#ffedd5",
+          "borderColor": "#fdba74",
+          "borderWidth": 1,
+          "radius": 6,
+          "link": "",
+          "linkTarget": "_self",
+          "content": "REȚETĂ DE CASĂ · ALUAT CROQUANT",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 11,
+          "bold": true,
+          "color": "#9a3412",
+          "align": "center",
+          "fit": "cover"
+        },
+        {
+          "id": 1797167967371,
+          "type": "text",
+          "shape": "rect",
+          "name": "Hero Title",
+          "x": 40,
+          "y": 140,
+          "w": 620,
+          "h": 200,
+          "rot": 0,
+          "opacity": 1,
+          "fill": "",
+          "borderColor": "",
+          "borderWidth": 0,
+          "radius": 0,
+          "link": "",
+          "linkTarget": "_self",
+          "content": "# Pizza cu Ciuperci & Mozzarella\n\nBlat aerat cu margine crocantă, sos aromat de roșii cu busuioc și ciuperci Champignon rumenite ușor înainte de coacere.",
+          "contentType": "markdown",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 18,
+          "color": "#431407",
+          "align": "left"
+        },
+        {
+          "id": 1797167969578,
+          "type": "text",
+          "shape": "rect",
+          "name": "Metric 1 - Timp",
+          "x": 40,
+          "y": 360,
+          "w": 195,
+          "h": 92,
+          "rot": 0,
+          "opacity": 1,
+          "fill": "#ffffff",
+          "borderColor": "#fed7aa",
+          "borderWidth": 1,
+          "radius": 12,
+          "link": "",
+          "linkTarget": "_self",
+          "content": "### Timp total\n**~80 min** (cu dospire)",
+          "contentType": "markdown",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 14,
+          "color": "#431407",
+          "align": "center"
+        },
+        {
+          "id": 1797167970671,
+          "type": "text",
+          "shape": "rect",
+          "name": "Metric 2 - Porții",
+          "x": 252,
+          "y": 360,
+          "w": 195,
+          "h": 92,
+          "rot": 0,
+          "opacity": 1,
+          "fill": "#ffffff",
+          "borderColor": "#fed7aa",
+          "borderWidth": 1,
+          "radius": 12,
+          "link": "",
+          "linkTarget": "_self",
+          "content": "### Porții\n**8 felii** (2 tăvi)",
+          "contentType": "markdown",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 14,
+          "color": "#431407",
+          "align": "center"
+        },
+        {
+          "id": 1797167975159,
+          "type": "text",
+          "shape": "rect",
+          "name": "Metric 3 - Cuptor",
+          "x": 464,
+          "y": 360,
+          "w": 196,
+          "h": 92,
+          "rot": 0,
+          "opacity": 1,
+          "fill": "#ffffff",
+          "borderColor": "#fed7aa",
+          "borderWidth": 1,
+          "radius": 12,
+          "link": "",
+          "linkTarget": "_self",
+          "content": "### Cuptor\n**240°C · 12 min**",
+          "contentType": "markdown",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 14,
+          "color": "#431407",
+          "align": "center"
+        },
+        {
+          "id": 1797167971868,
+          "type": "text",
+          "shape": "rect",
+          "name": "CTA Ingrediente",
+          "x": 40,
+          "y": 482,
+          "w": 270,
+          "h": 54,
+          "rot": 0,
+          "opacity": 1,
+          "fill": "#c2410c",
+          "borderColor": "",
+          "borderWidth": 0,
+          "radius": 10,
+          "link": "",
+          "linkTarget": "_self",
+          "content": "Vezi Ingredientele →",
+          "contentType": "plain",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 15,
+          "color": "#ffffff",
+          "align": "center",
+          "bold": true,
+          "linkPageId": "pizza-slide-2"
+        },
+        {
+          "id": 1797167971993,
+          "type": "image",
+          "shape": "rect",
+          "name": "Ilustrație Pizza cu Ciuperci",
+          "x": 690,
+          "y": 96,
+          "w": 470,
+          "h": 520,
+          "rot": 0,
+          "opacity": 1,
+          "fill": "#fff7ed",
+          "borderColor": "#fed7aa",
+          "borderWidth": 1,
+          "radius": 16,
+          "link": "",
+          "linkTarget": "_self",
+          "fit": "contain",
+          "src": "./assets/img/Ilustra-ie-Pizza-cu-Ciuperci.svg"
+        }
+      ]
+    },
+    {
+      "id": "pizza-slide-2",
+      "title": "02. Ingrediente",
+      "width": 1200,
+      "height": 675,
+      "bgColor": "#ffffff",
+      "bgImage": null,
+      "frames": [
+        {
+          "id": 1797167970435,
+          "type": "nav",
+          "shape": "rect",
+          "name": "Navigation 1",
+          "x": 40,
+          "y": 24,
+          "w": 1120,
+          "h": 48,
+          "rot": 0,
+          "opacity": 1,
+          "fill": "",
+          "borderColor": "",
+          "borderWidth": 0,
+          "radius": 10,
+          "link": "",
+          "linkTarget": "_self",
+          "navBg": "#7c2d12",
+          "navColor": "#fff7ed",
+          "fontFamily": "DM Sans",
+          "fontSize": 14,
+          "navItems": [
+            {
+              "label": "01 Pizza cu Ciuperci",
+              "href": "",
+              "target": "_self",
+              "pageId": "pizza-slide-1"
+            },
+            {
+              "label": "02 Ingrediente",
+              "href": "",
+              "target": "_self",
+              "pageId": "pizza-slide-2"
+            },
+            {
+              "label": "03 Preparare & Coacere",
+              "href": "",
+              "target": "_self",
+              "pageId": "pizza-slide-3"
+            }
+          ]
+        },
+        {
+          "id": 1797167970820,
+          "type": "text",
+          "shape": "rect",
+          "name": "Ingrediente Heading",
+          "x": 40,
+          "y": 92,
+          "w": 1120,
+          "h": 74,
+          "rot": 0,
+          "opacity": 1,
+          "fill": "",
+          "borderColor": "",
+          "borderWidth": 0,
+          "radius": 0,
+          "link": "",
+          "linkTarget": "_self",
+          "content": "## Ingrediente necesare (2 pizza medii / 8 felii)\nPregătește ingredientele la temperatura camerei pentru un aluat elastic și un topping echilibrat.",
+          "contentType": "markdown",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 16,
+          "color": "#431407",
+          "align": "left"
+        },
+        {
+          "id": 1797167969914,
+          "type": "table",
+          "shape": "rect",
+          "name": "Tabel Ingrediente",
+          "x": 40,
+          "y": 184,
+          "w": 720,
+          "h": 436,
+          "rot": 0,
+          "opacity": 1,
+          "fill": "#ffffff",
+          "borderColor": "#fed7aa",
+          "borderWidth": 1,
+          "radius": 0,
+          "link": "",
+          "linkTarget": "_self",
+          "rows": 7,
+          "cols": 3,
+          "header": true,
+          "tableData": [
+            [
+              {
+                "type": "text",
+                "text": "Ingredient",
+                "src": ""
+              },
+              {
+                "type": "text",
+                "text": "Cantitate",
+                "src": ""
+              },
+              {
+                "type": "text",
+                "text": "Secțiune",
+                "src": ""
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Făină albă tip 00 sau 650",
+                "src": ""
+              },
+              {
+                "type": "text",
+                "text": "500 g",
+                "src": ""
+              },
+              {
+                "type": "text",
+                "text": "Aluat",
+                "src": ""
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Apă călduță",
+                "src": ""
+              },
+              {
+                "type": "text",
+                "text": "300 ml",
+                "src": ""
+              },
+              {
+                "type": "text",
+                "text": "Aluat",
+                "src": ""
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Drojdie uscată + Zahăr",
+                "src": ""
+              },
+              {
+                "type": "text",
+                "text": "7 g + 1 linguriță",
+                "src": ""
+              },
+              {
+                "type": "text",
+                "text": "Aluat",
+                "src": ""
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Ulei de măsline + Sare",
+                "src": ""
+              },
+              {
+                "type": "text",
+                "text": "2 linguri + 10 g",
+                "src": ""
+              },
+              {
+                "type": "text",
+                "text": "Aluat",
+                "src": ""
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Ciuperci Champignon proaspete",
+                "src": ""
+              },
+              {
+                "type": "text",
+                "text": "350 g (feliate)",
+                "src": ""
+              },
+              {
+                "type": "text",
+                "text": "Topping",
+                "src": ""
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Sos de roșii cu oregano + Mozzarella",
+                "src": ""
+              },
+              {
+                "type": "text",
+                "text": "200 ml + 250 g",
+                "src": ""
+              },
+              {
+                "type": "text",
+                "text": "Topping",
+                "src": ""
+              }
+            ]
+          ]
+        },
+        {
+          "id": 1797167971310,
+          "type": "text",
+          "shape": "rect",
+          "name": "Secretul Bucătarului",
+          "x": 786,
+          "y": 184,
+          "w": 374,
+          "h": 344,
+          "rot": 0,
+          "opacity": 1,
+          "fill": "#fff7ed",
+          "borderColor": "#fdba74",
+          "borderWidth": 1,
+          "radius": 14,
+          "link": "",
+          "linkTarget": "_self",
+          "content": "### Secretul Bucătarului\n\nCiupercile crude lasă multă apă în cuptor. **Trage-le 4–5 minute la tigaie** în 1 lingură de ulei cu puțin usturoi și cimbru înainte de a le așeza peste mozzarella.\n\n- Aluatul rămâne **crocant** la mijloc\n- Aroma ciupercilor devine mult mai intensă\n- Adaugă **busuioc proaspăt** doar după coacere",
+          "contentType": "markdown",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 14,
+          "color": "#431407",
+          "align": "left"
+        },
+        {
+          "id": 1797167973557,
+          "type": "text",
+          "shape": "rect",
+          "name": "CTA Preparare",
+          "x": 786,
+          "y": 556,
+          "w": 374,
+          "h": 60,
+          "rot": 0,
+          "opacity": 1,
+          "fill": "#c2410c",
+          "borderColor": "",
+          "borderWidth": 0,
+          "radius": 10,
+          "link": "",
+          "linkTarget": "_self",
+          "content": "Mergi la Preparare →",
+          "contentType": "plain",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 15,
+          "color": "#ffffff",
+          "align": "center",
+          "bold": true,
+          "linkPageId": "pizza-slide-3"
+        }
+      ]
+    },
+    {
+      "id": "pizza-slide-3",
+      "title": "03. Preparare & Coacere",
+      "width": 1200,
+      "height": 675,
+      "bgColor": "#fffbeb",
+      "bgImage": null,
+      "frames": [
+        {
+          "id": 1797167971880,
+          "type": "nav",
+          "shape": "rect",
+          "name": "Navigation 1",
+          "x": 40,
+          "y": 24,
+          "w": 1120,
+          "h": 48,
+          "rot": 0,
+          "opacity": 1,
+          "fill": "",
+          "borderColor": "",
+          "borderWidth": 0,
+          "radius": 10,
+          "link": "",
+          "linkTarget": "_self",
+          "navBg": "#7c2d12",
+          "navColor": "#fff7ed",
+          "fontFamily": "DM Sans",
+          "fontSize": 14,
+          "navItems": [
+            {
+              "label": "01 Pizza cu Ciuperci",
+              "href": "",
+              "target": "_self",
+              "pageId": "pizza-slide-1"
+            },
+            {
+              "label": "02 Ingrediente",
+              "href": "",
+              "target": "_self",
+              "pageId": "pizza-slide-2"
+            },
+            {
+              "label": "03 Preparare & Coacere",
+              "href": "",
+              "target": "_self",
+              "pageId": "pizza-slide-3"
+            }
+          ]
+        },
+        {
+          "id": 1797167975654,
+          "type": "text",
+          "shape": "rect",
+          "name": "Preparare Heading",
+          "x": 40,
+          "y": 92,
+          "w": 1120,
+          "h": 74,
+          "rot": 0,
+          "opacity": 1,
+          "fill": "",
+          "borderColor": "",
+          "borderWidth": 0,
+          "radius": 0,
+          "link": "",
+          "linkTarget": "_self",
+          "content": "## Mod de preparare pas cu pas\nUrmează cei 3 pași simpli pentru o pizza de casă aromată și bine rumenită.",
+          "contentType": "markdown",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 16,
+          "color": "#431407",
+          "align": "left"
+        },
+        {
+          "id": 1797167974912,
+          "type": "text",
+          "shape": "rect",
+          "name": "Pasul 1 - Aluatul",
+          "x": 40,
+          "y": 186,
+          "w": 356,
+          "h": 260,
+          "rot": 0,
+          "opacity": 1,
+          "fill": "#ffffff",
+          "borderColor": "#fed7aa",
+          "borderWidth": 1,
+          "radius": 14,
+          "link": "",
+          "linkTarget": "_self",
+          "content": "### Pasul 1 — Aluatul\n\n1. Dizolvă drojdia și zahărul în apa călduță (5 min).\n2. Frământă cu făina, sarea și uleiul timp de **8–10 minute**.\n3. Acoperă bolul și lasă la dospit **45–60 min** până își dublează volumul.",
+          "contentType": "markdown",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 14,
+          "color": "#431407",
+          "align": "left"
+        },
+        {
+          "id": 1797167966609,
+          "type": "text",
+          "shape": "rect",
+          "name": "Pasul 2 - Sosul & Ciupercile",
+          "x": 422,
+          "y": 186,
+          "w": 356,
+          "h": 260,
+          "rot": 0,
+          "opacity": 1,
+          "fill": "#ffffff",
+          "borderColor": "#fed7aa",
+          "borderWidth": 1,
+          "radius": 14,
+          "link": "",
+          "linkTarget": "_self",
+          "content": "### Pasul 2 — Sosul & Ciupercile\n\n1. Feliază ciupercile și sotează-le 4–5 min cu un praf de sare și piper.\n2. Împarte aluatul în 2 bile și întinde discuri subțiri pe hârtie de copt.\n3. Unge cu sos de roșii, presară mozzarella și distribuie ciupercile.",
+          "contentType": "markdown",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 14,
+          "color": "#431407",
+          "align": "left"
+        },
+        {
+          "id": 1797167970895,
+          "type": "text",
+          "shape": "rect",
+          "name": "Pasul 3 - Coacerea",
+          "x": 804,
+          "y": 186,
+          "w": 356,
+          "h": 260,
+          "rot": 0,
+          "opacity": 1,
+          "fill": "#ffffff",
+          "borderColor": "#fed7aa",
+          "borderWidth": 1,
+          "radius": 14,
+          "link": "",
+          "linkTarget": "_self",
+          "content": "### Pasul 3 — Coacerea\n\n1. Preîncălzește cuptorul la **240°C** (ideal cu tava încinsă înăuntru).\n2. Coace **10–12 minute** până când marginile devin aurii.\n3. Presară busuioc proaspăt și câteva picături de ulei de măsline.",
+          "contentType": "markdown",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 14,
+          "color": "#431407",
+          "align": "left"
+        },
+        {
+          "id": 1797167966373,
+          "type": "audio",
+          "shape": "rect",
+          "name": "Semnal Timer Cuptor",
+          "x": 40,
+          "y": 474,
+          "w": 738,
+          "h": 134,
+          "rot": 0,
+          "opacity": 1,
+          "fill": "#ffffff",
+          "borderColor": "#fed7aa",
+          "borderWidth": 1,
+          "radius": 12,
+          "link": "",
+          "linkTarget": "_self",
+          "audioTitle": "Timer Cuptor — 12 minute (Sunet Demo)",
+          "audioArtist": "Poftă bună! Îl poți înlocui cu propria notiță audio.",
+          "audioAccent": "#c2410c",
+          "controls": true,
+          "loop": false,
+          "muted": false,
+          "src": "./assets/audio/Timer-Cuptor-12-minute-Sunet-Demo.wav"
+        },
+        {
+          "id": 1797167974842,
+          "type": "text",
+          "shape": "rect",
+          "name": "Înapoi la Slide 01",
+          "x": 804,
+          "y": 494,
+          "w": 356,
+          "h": 94,
+          "rot": 0,
+          "opacity": 1,
+          "fill": "#7c2d12",
+          "borderColor": "",
+          "borderWidth": 0,
+          "radius": 12,
+          "link": "",
+          "linkTarget": "_self",
+          "content": "← Înapoi la Prezentare (Slide 01)",
+          "contentType": "plain",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 15,
+          "color": "#fff7ed",
+          "align": "center",
+          "bold": true,
+          "linkPageId": "pizza-slide-1"
+        }
+      ]
+    }
+  ],
+  "updatedAt": 1797167977615
+}

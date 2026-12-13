@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rețetă: Pizza cu Ciuperci</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 24px 72px;
+      background: #0f172a;
+      font-family: 'DM Sans', system-ui, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 28px;
+      min-height: 100vh;
+    }
+    .slide-page {
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.22);
+      border-radius: 6px;
+      flex-shrink: 0;
+      display: none;
+    }
+    .slide-page.active { display: block; }
+    .frame { position: absolute; overflow: hidden; }
+    .frame-link { display: block; width: 100%; height: 100%; color: inherit; text-decoration: none; }
+    .frame-text { width: 100%; height: 100%; padding: 14px; display: flex; align-items: center; white-space: pre-wrap; word-break: break-word; }
+    .frame-text.md-prose { display: block; overflow: auto; white-space: normal; }
+    .md-prose h1, .md-prose h2, .md-prose h3 { font-family: 'Plus Jakarta Sans', sans-serif; margin: 0.3em 0; }
+    .md-prose p { margin: 0.35em 0; line-height: 1.5; }
+    .md-prose ul, .md-prose ol { margin: 0.35em 0; padding-left: 1.4em; }
+    .frame-image img { width: 100%; height: 100%; display: block; }
+    .frame-video video, .frame-video iframe { width: 100%; height: 100%; border: 0; display: block; object-fit: cover; }
+    .frame-audio { width: 100%; height: 100%; padding: 12px 16px; display: flex; flex-direction: column; justify-content: center; gap: 8px; }
+    .audio-title { font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 14px; color: #0f172a; }
+    .audio-artist { font-size: 12px; color: #64748b; }
+    .frame-audio audio { width: 100%; height: 34px; }
+    .frame-nav { display: flex; align-items: center; width: 100%; height: 100%; }
+    .frame-nav a { flex: 1; display: flex; align-items: center; justify-content: center; height: 100%; text-decoration: none; font-weight: 600; padding: 0 12px; transition: opacity 0.15s; }
+    .frame-nav a:hover { opacity: 0.8; }
+    .frame-table table { width: 100%; height: 100%; border-collapse: collapse; }
+    .frame-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: center; vertical-align: middle; font-size: 14px; }
+    .cell-link { display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%; height: 100%; color: inherit; text-decoration: none; transition: opacity 0.15s; }
+    .cell-link:hover { opacity: 0.8; }
+    
+    .deck-controls {
+      position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%);
+      display: flex; align-items: center; gap: 12px;
+      background: rgba(15, 23, 42, 0.92); color: #fff;
+      padding: 8px 16px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.14);
+      backdrop-filter: blur(8px); z-index: 999;
+    }
+    .deck-controls button {
+      background: #2563eb; color: #fff; border: none; border-radius: 6px;
+      padding: 6px 14px; font-weight: 600; cursor: pointer; font-size: 13px;
+    }
+    .deck-controls button:disabled { opacity: 0.4; cursor: default; }
+    .deck-counter { font-size: 13px; font-variant-numeric: tabular-nums; min-width: 56px; text-align: center; }
+  </style>
+</head>
+<body>
+  
+      <section id="slide-1" class="slide-page active" style="width:1200px;height:675px;background:#fffbeb;">
+        <div class="frame frame-nav" style="left:40px;top:24px;width:1120px;height:48px;opacity:1;border-radius:10px"><nav class="frame-nav" style="background:#7c2d12;"><a href="#slide-1" onclick="goToSlide(0);return false;" style="color:#fff7ed;font-family:'DM Sans',sans-serif;font-size:14px;">01 Pizza cu Ciuperci</a><a href="#slide-2" onclick="goToSlide(1);return false;" style="color:#fff7ed;font-family:'DM Sans',sans-serif;font-size:14px;">02 Ingrediente</a><a href="#slide-3" onclick="goToSlide(2);return false;" style="color:#fff7ed;font-family:'DM Sans',sans-serif;font-size:14px;">03 Preparare &amp; Coacere</a></nav></div>
+        <div class="frame frame-shape" style="left:40px;top:96px;width:300px;height:32px;opacity:1;background:#ffedd5;border:1px solid #fdba74;border-radius:6px"><div style="position:relative;width:100%;height:100%;"><div style="position:relative;z-index:1;width:100%;height:100%;padding:12px;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Plus Jakarta Sans',sans-serif;font-size:11px;font-weight:600;color:#9a3412;white-space:pre-wrap;word-break:break-word;">REȚETĂ DE CASĂ · ALUAT CROQUANT</div></div></div>
+        <div class="frame frame-text" style="left:40px;top:140px;width:620px;height:200px;opacity:1"><div class="frame-text md-prose" style="justify-content:flex-start;text-align:left;font-family:'Plus Jakarta Sans',sans-serif;font-size:18px;font-weight:400;font-style:normal;color:#431407"><h1>Pizza cu Ciuperci &amp; Mozzarella</h1><p>Blat aerat cu margine crocantă, sos aromat de roșii cu busuioc și ciuperci Champignon rumenite ușor înainte de coacere.</p></div></div>
+        <div class="frame frame-text" style="left:40px;top:360px;width:195px;height:92px;opacity:1;background:#ffffff;border:1px solid #fed7aa;border-radius:12px"><div class="frame-text md-prose" style="justify-content:center;text-align:center;font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;font-weight:400;font-style:normal;color:#431407"><h3>Timp total</h3><p><strong>~80 min</strong> (cu dospire)</p></div></div>
+        <div class="frame frame-text" style="left:252px;top:360px;width:195px;height:92px;opacity:1;background:#ffffff;border:1px solid #fed7aa;border-radius:12px"><div class="frame-text md-prose" style="justify-content:center;text-align:center;font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;font-weight:400;font-style:normal;color:#431407"><h3>Porții</h3><p><strong>8 felii</strong> (2 tăvi)</p></div></div>
+        <div class="frame frame-text" style="left:464px;top:360px;width:196px;height:92px;opacity:1;background:#ffffff;border:1px solid #fed7aa;border-radius:12px"><div class="frame-text md-prose" style="justify-content:center;text-align:center;font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;font-weight:400;font-style:normal;color:#431407"><h3>Cuptor</h3><p><strong>240°C · 12 min</strong></p></div></div>
+        <div class="frame frame-text" style="left:40px;top:482px;width:270px;height:54px;opacity:1;background:#c2410c;border-radius:10px"><a class="frame-link" href="#slide-2" onclick="goToSlide(1);return false;"><div class="frame-text" style="justify-content:center;text-align:center;font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;font-weight:700;font-style:normal;color:#ffffff">Vezi Ingredientele →</div></a></div>
+        <div class="frame frame-image" style="left:690px;top:96px;width:470px;height:520px;opacity:1;background:#fff7ed;border:1px solid #fed7aa;border-radius:16px"><img src="./assets/img/Ilustra-ie-Pizza-cu-Ciuperci.svg" alt="Ilustrație Pizza cu Ciuperci" style="object-fit:contain;object-position:50% 50%;"></div>
+      </section>
+
+      <section id="slide-2" class="slide-page" style="width:1200px;height:675px;background:#ffffff;">
+        <div class="frame frame-nav" style="left:40px;top:24px;width:1120px;height:48px;opacity:1;border-radius:10px"><nav class="frame-nav" style="background:#7c2d12;"><a href="#slide-1" onclick="goToSlide(0);return false;" style="color:#fff7ed;font-family:'DM Sans',sans-serif;font-size:14px;">01 Pizza cu Ciuperci</a><a href="#slide-2" onclick="goToSlide(1);return false;" style="color:#fff7ed;font-family:'DM Sans',sans-serif;font-size:14px;">02 Ingrediente</a><a href="#slide-3" onclick="goToSlide(2);return false;" style="color:#fff7ed;font-family:'DM Sans',sans-serif;font-size:14px;">03 Preparare &amp; Coacere</a></nav></div>
+        <div class="frame frame-text" style="left:40px;top:92px;width:1120px;height:74px;opacity:1"><div class="frame-text md-prose" style="justify-content:flex-start;text-align:left;font-family:'Plus Jakarta Sans',sans-serif;font-size:16px;font-weight:400;font-style:normal;color:#431407"><h2>Ingrediente necesare (2 pizza medii / 8 felii)</h2><p>Pregătește ingredientele la temperatura camerei pentru un aluat elastic și un topping echilibrat.</p></div></div>
+        <div class="frame frame-table" style="left:40px;top:184px;width:720px;height:436px;opacity:1;background:#ffffff;border:1px solid #fed7aa"><table><tr><td style="font-weight:700;background:#f1f5f9;"><span>Ingredient</span></td><td style="font-weight:700;background:#f1f5f9;"><span>Cantitate</span></td><td style="font-weight:700;background:#f1f5f9;"><span>Secțiune</span></td></tr><tr><td style=""><span>Făină albă tip 00 sau 650</span></td><td style=""><span>500 g</span></td><td style=""><span>Aluat</span></td></tr><tr><td style=""><span>Apă călduță</span></td><td style=""><span>300 ml</span></td><td style=""><span>Aluat</span></td></tr><tr><td style=""><span>Drojdie uscată + Zahăr</span></td><td style=""><span>7 g + 1 linguriță</span></td><td style=""><span>Aluat</span></td></tr><tr><td style=""><span>Ulei de măsline + Sare</span></td><td style=""><span>2 linguri + 10 g</span></td><td style=""><span>Aluat</span></td></tr><tr><td style=""><span>Ciuperci Champignon proaspete</span></td><td style=""><span>350 g (feliate)</span></td><td style=""><span>Topping</span></td></tr><tr><td style=""><span>Sos de roșii cu oregano + Mozzarella</span></td><td style=""><span>200 ml + 250 g</span></td><td style=""><span>Topping</span></td></tr></table></div>
+        <div class="frame frame-text" style="left:786px;top:184px;width:374px;height:344px;opacity:1;background:#fff7ed;border:1px solid #fdba74;border-radius:14px"><div class="frame-text md-prose" style="justify-content:flex-start;text-align:left;font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;font-weight:400;font-style:normal;color:#431407"><h3>Secretul Bucătarului</h3><p>Ciupercile crude lasă multă apă în cuptor. <strong>Trage-le 4–5 minute la tigaie</strong> în 1 lingură de ulei cu puțin usturoi și cimbru înainte de a le așeza peste mozzarella.</p><ul><li>Aluatul rămâne <strong>crocant</strong> la mijloc</li><li>Aroma ciupercilor devine mult mai intensă</li><li>Adaugă <strong>busuioc proaspăt</strong> doar după coacere</li></ul></div></div>
+        <div class="frame frame-text" style="left:786px;top:556px;width:374px;height:60px;opacity:1;background:#c2410c;border-radius:10px"><a class="frame-link" href="#slide-3" onclick="goToSlide(2);return false;"><div class="frame-text" style="justify-content:center;text-align:center;font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;font-weight:700;font-style:normal;color:#ffffff">Mergi la Preparare →</div></a></div>
+      </section>
+
+      <section id="slide-3" class="slide-page" style="width:1200px;height:675px;background:#fffbeb;">
+        <div class="frame frame-nav" style="left:40px;top:24px;width:1120px;height:48px;opacity:1;border-radius:10px"><nav class="frame-nav" style="background:#7c2d12;"><a href="#slide-1" onclick="goToSlide(0);return false;" style="color:#fff7ed;font-family:'DM Sans',sans-serif;font-size:14px;">01 Pizza cu Ciuperci</a><a href="#slide-2" onclick="goToSlide(1);return false;" style="color:#fff7ed;font-family:'DM Sans',sans-serif;font-size:14px;">02 Ingrediente</a><a href="#slide-3" onclick="goToSlide(2);return false;" style="color:#fff7ed;font-family:'DM Sans',sans-serif;font-size:14px;">03 Preparare &amp; Coacere</a></nav></div>
+        <div class="frame frame-text" style="left:40px;top:92px;width:1120px;height:74px;opacity:1"><div class="frame-text md-prose" style="justify-content:flex-start;text-align:left;font-family:'Plus Jakarta Sans',sans-serif;font-size:16px;font-weight:400;font-style:normal;color:#431407"><h2>Mod de preparare pas cu pas</h2><p>Urmează cei 3 pași simpli pentru o pizza de casă aromată și bine rumenită.</p></div></div>
+        <div class="frame frame-text" style="left:40px;top:186px;width:356px;height:260px;opacity:1;background:#ffffff;border:1px solid #fed7aa;border-radius:14px"><div class="frame-text md-prose" style="justify-content:flex-start;text-align:left;font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;font-weight:400;font-style:normal;color:#431407"><h3>Pasul 1 — Aluatul</h3><ol><li>Dizolvă drojdia și zahărul în apa călduță (5 min).</li><li>Frământă cu făina, sarea și uleiul timp de <strong>8–10 minute</strong>.</li><li>Acoperă bolul și lasă la dospit <strong>45–60 min</strong> până își dublează volumul.</li></ol></div></div>
+        <div class="frame frame-text" style="left:422px;top:186px;width:356px;height:260px;opacity:1;background:#ffffff;border:1px solid #fed7aa;border-radius:14px"><div class="frame-text md-prose" style="justify-content:flex-start;text-align:left;font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;font-weight:400;font-style:normal;color:#431407"><h3>Pasul 2 — Sosul &amp; Ciupercile</h3><ol><li>Feliază ciupercile și sotează-le 4–5 min cu un praf de sare și piper.</li><li>Împarte aluatul în 2 bile și întinde discuri subțiri pe hârtie de copt.</li><li>Unge cu sos de roșii, presară mozzarella și distribuie ciupercile.</li></ol></div></div>
+        <div class="frame frame-text" style="left:804px;top:186px;width:356px;height:260px;opacity:1;background:#ffffff;border:1px solid #fed7aa;border-radius:14px"><div class="frame-text md-prose" style="justify-content:flex-start;text-align:left;font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;font-weight:400;font-style:normal;color:#431407"><h3>Pasul 3 — Coacerea</h3><ol><li>Preîncălzește cuptorul la <strong>240°C</strong> (ideal cu tava încinsă înăuntru).</li><li>Coace <strong>10–12 minute</strong> până când marginile devin aurii.</li><li>Presară busuioc proaspăt și câteva picături de ulei de măsline.</li></ol></div></div>
+        <div class="frame frame-audio" style="left:40px;top:474px;width:738px;height:134px;opacity:1;background:#ffffff;border:1px solid #fed7aa;border-radius:12px">
+      <div class="frame-audio">
+        <div class="audio-meta">
+          <div class="audio-title">Timer Cuptor — 12 minute (Sunet Demo)</div>
+          <div class="audio-artist">Poftă bună! Îl poți înlocui cu propria notiță audio.</div>
+        </div>
+        <audio src="./assets/audio/Timer-Cuptor-12-minute-Sunet-Demo.wav" controls></audio>
+      </div></div>
+        <div class="frame frame-text" style="left:804px;top:494px;width:356px;height:94px;opacity:1;background:#7c2d12;border-radius:12px"><a class="frame-link" href="#slide-1" onclick="goToSlide(0);return false;"><div class="frame-text" style="justify-content:center;text-align:center;font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;font-weight:700;font-style:normal;color:#fff7ed">← Înapoi la Prezentare (Slide 01)</div></a></div>
+      </section>
+  
+  <div class="deck-controls">
+    <button id="prevBtn" onclick="prevSlide()">← Prev</button>
+    <span class="deck-counter" id="deckCounter">1 / 3</span>
+    <button id="nextBtn" onclick="nextSlide()">Next →</button>
+  </div>
+  <script>
+    const slides = Array.from(document.querySelectorAll('.slide-page'));
+    let current = 0;
+    function goToSlide(idx) {
+      if (idx < 0 || idx >= slides.length) return;
+      
+      slides.forEach((s, i) => s.classList.toggle('active', i === idx));
+      current = idx;
+      const c = document.getElementById('deckCounter');
+      if (c) c.textContent = (idx + 1) + ' / ' + slides.length;
+      const p = document.getElementById('prevBtn');
+      const n = document.getElementById('nextBtn');
+      if (p) p.disabled = idx === 0;
+      if (n) n.disabled = idx === slides.length - 1;
+    }
+    function prevSlide() { goToSlide(current - 1); }
+    function nextSlide() { goToSlide(current + 1); }
+    
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === ' ') nextSlide();
+      if (e.key === 'ArrowLeft') prevSlide();
+    });
+    goToSlide(0);
+  </script>
+</body>
+</html>
